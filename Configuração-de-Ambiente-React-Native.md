@@ -22,7 +22,7 @@ Instalação do React Native em ambiente linux.
 
 Instalação do React Native em ambiente Windows.
 
-1. Instalação Dependências [instalando dependências]
+1. Instalação Dependências [instalando dependências] (https://github.com/ES2-UFPI/Unichat/wiki/Dependências-Linux)
 2. Configuração do SDK do Android [Configurando SDK]
 3. instale e configure o emulador Genymotion [Configurando Genymotion]
 
