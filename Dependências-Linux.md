@@ -11,7 +11,7 @@ Para isso entre no [site](https://nodejs.org/en/download/) do nodejs baixe o arq
 ## Instalando React Native Cli
 ***
 
-Com o nodejs instalado podemos usar o [npm](https://www.w3schools.com/whatis/whatis_npm.asp) agora para instalar a CLI do react native:
+Com o nodejs instalado podemos usar o [npm](https://github.com/ES2-UFPI/Unichat/wiki/Dependências-Linux) agora para instalar a CLI do react native:
 
 ```sh
 npm install -g react-native-cli
