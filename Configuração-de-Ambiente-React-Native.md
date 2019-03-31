@@ -14,7 +14,7 @@ O editor de código que recomendo é o Visual Studio Code da microsoft, é um ed
 Instalação do React Native em ambiente linux.
 
 1. Instalação Dependências [instalando dependências](https://github.com/ES2-UFPI/Unichat/wiki/Dependências-Linux)
-2. Configuração do SDK do Android [Configurando SDK]
+2. Configuração do SDK do Android [Configurando SDK](https://github.com/ES2-UFPI/Unichat/wiki/Configurando-SDK-do-Android-no-Linux-e-OS-X-(Mac))
 3. instale e configure o emulador Genymotion [Configurando Genymotion]
 
 ## Windows
