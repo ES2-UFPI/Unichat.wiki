@@ -1,6 +1,6 @@
 # Ambiente React Native (Android)
 ***
-#Editor ou IDE
+##Editor ou IDE
 ***
 O editor de código que recomendo é o Visual Studio Code da microsoft, é um editor bem completo que conta com diveros recursos como, autocomplete, debugging e outras diversas features. Fique a vontade para escolher o editor que lhe preferir.
 
@@ -8,7 +8,7 @@ O editor de código que recomendo é o Visual Studio Code da microsoft, é um ed
 [Atom] (https://atom.io)
 [Sublime Text] (https://www.sublimetext.com)
 
-#Linux
+##Linux
 ***
 
 Instalação do React Native em ambiente linux.
@@ -17,7 +17,7 @@ Instalação do React Native em ambiente linux.
 2. Configuração do SDK do Android [Configurando SDK]
 3. instale e configure o emulador Genymotion [Configurando Genymotion]
 
-#Windows
+##Windows
 ***
 
 Instalação do React Native em ambiente Windows.
@@ -26,7 +26,7 @@ Instalação do React Native em ambiente Windows.
 2. Configuração do SDK do Android [Configurando SDK]
 3. instale e configure o emulador Genymotion [Configurando Genymotion]
 
-#OS X (Mac)
+##OS X (Mac)
 ***
 
 Instalação do React Native em ambiente Windows.
