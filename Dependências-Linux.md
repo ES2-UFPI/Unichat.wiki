@@ -16,15 +16,18 @@ Com o nodejs instalado podemos usar o [npm](https://www.w3schools.com/whatis/wha
 `npm install -g react-native-cli` 
 
 Você pode utilizar o [yarn](https://yarnpkg.com/pt-BR/) também para fazer a instalação fica a seu critério.
+
 `yarn add -g react-native-cli`
 
 ## Instalando o JDK(Java Development Kit)
 ***
 
 Agora precisamos instalar a versão 8 (ou posterior) da JDK, use o seguinte comando:
+
 `sudo add-apt-repository ppa:openjdk-r/ppa
  sudo apt-get update
  sudo apt-get install openjdk-8-jdk`
 
 Verifique se foi instalado corretamente
+
 `java -version`
