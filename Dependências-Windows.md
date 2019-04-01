@@ -32,14 +32,18 @@ choco
 ```
 
 Com o Chocolatey instalado, vamos instalar o Node, Python2 e a JDK8 (Java Development Kit 8):
+
 ```sh
 choco install -y nodejs.install python2 jdk8
 ```
+
+_Caso já possua o Node e o JDK instalados, certifique-se que a versão do Node é superior a 4 e que a versão do JDK é superior a 8._
+
 Com o NodeJS instalado, vamos instalar o CLI (Command Line Interface) do React Native:
 ```sh
 npm install -g react-native-cli
 ```
-Se você obter um erro “Cannot find module ‘npmlog’”, execute o comando
+Se você obter um erro **Cannot find module ‘npmlog’**, execute o comando
 ```sh
 curl -0 -L https://npmjs.org/install.sh | sudo sh
 ```
