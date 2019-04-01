@@ -4,7 +4,8 @@ Crie uma pasta em um local desejado para instalação da SDK. Ex: `C:\Android\Sd
 
 Anote esse caminho para ser utilizado posteriormente
 
-Acesse esse [link](https://developer.android.com/studio/#downloads), e desça a página até chegar na seguinte seção:
+Acesse esse [link](https://developer.android.com/studio/#downloads), e desça a página até chegar na seguinte seção selecionando logo após o download par Windows:
+
 ![](https://i.ibb.co/c6kPKNp/Captura-de-Tela-selecionar-rea-20190401175541.png)
 
 Após feito o Download, extraia o conteúdo do pacote para a pasta criada no passo anterior.
