@@ -1,5 +1,3 @@
-Para configurar o ambiente Android no Windows, vamos precisar instalar 4 dependências: Node, Python2, JDK e Android Studio
-
 ## Instalando Chocolatey
 Para instalar as libs no Windows, vamos utilizar um Package Manager chamado Chocolatey. Execute o prompt de comando como administrador utilizando a tecla “Windows + X” ou clicando com o botão direito sobre o botão “Iniciar”:
 
