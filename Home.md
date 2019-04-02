@@ -7,3 +7,12 @@ O editor de código que recomendo é o Visual Studio Code da microsoft, é um ed
 * [Visual Studio Code](https://code.visualstudio.com)
 * [Atom](https://atom.io)
 * [Sublime Text Editor](https://www.sublimetext.com)
+
+## Configuração de Ambiente
+***
+Precisamos configurar nosso ambiente de desenvolvimento, para isso escolha um dos tutoriais abaixo de acordo com o seu sistema e siga-o.
+[Linux](https://github.com/ES2-UFPI/Unichat/wiki/Ambiente-Linux)
+[Windows](https://github.com/ES2-UFPI/Unichat/wiki/Ambiente-Windows)
+[MacOs](https://github.com/ES2-UFPI/Unichat/wiki/Ambiente-MacOS)
+
+## Configuração do genymotion
