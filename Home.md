@@ -1,1 +1,1 @@
-Welcome to the Unichat wiki!
+Nesta wiki iremos descrever os passos para se começar no mundo do React Native, lets code :smile_cat: 
