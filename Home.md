@@ -11,8 +11,8 @@ O editor de código que recomendo é o Visual Studio Code da microsoft, é um ed
 ## Configuração de Ambiente
 ***
 Precisamos configurar nosso ambiente de desenvolvimento, para isso escolha um dos tutoriais abaixo de acordo com o seu sistema e siga-o.
-[Linux](https://github.com/ES2-UFPI/Unichat/wiki/Ambiente-Linux)
-[Windows](https://github.com/ES2-UFPI/Unichat/wiki/Ambiente-Windows)
-[MacOs](https://github.com/ES2-UFPI/Unichat/wiki/Ambiente-MacOS)
+* [Linux](https://github.com/ES2-UFPI/Unichat/wiki/Ambiente-Linux)
+* [Windows](https://github.com/ES2-UFPI/Unichat/wiki/Ambiente-Windows)
+* [MacOs](https://github.com/ES2-UFPI/Unichat/wiki/Ambiente-MacOS)
 
 ## Configuração do genymotion
