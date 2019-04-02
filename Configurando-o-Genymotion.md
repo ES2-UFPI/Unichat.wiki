@@ -1,5 +1,3 @@
-Genymotion é um emulador android muito utilizado por desenvolvedores de app, é mais leve e mais rapido.
-
 ## VirtualBox
 
 Para utilizar do Genymotion é necessário possuir o VirtualBox na maquina, em ambiente linux (Debian-base) utiliza o seguinte comando:
