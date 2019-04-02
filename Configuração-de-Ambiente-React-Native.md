@@ -31,6 +31,6 @@ Instalação do React Native em ambiente Windows.
 
 Instalação do React Native em ambiente OS X.
 
-1. [instalando dependências]
-2. [Configurando SDK]
+1. [instalando dependências](https://github.com/ES2-UFPI/Unichat/wiki/Depend%C3%AAncias---MacOS)
+2. [Configurando SDK](https://github.com/ES2-UFPI/Unichat/wiki/Configurando-SDK-do-Android-no-Linux-e-OS-X-(Mac))
 3. [Configurando Genymotion](https://github.com/ES2-UFPI/Unichat/wiki/Configurando-o-Genymotion)
