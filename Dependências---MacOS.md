@@ -25,9 +25,9 @@ Com o NodeJS instalado podemos seguir para a instalação da CLI (Command Line I
 
 ```sh
 npm install -g react-native-cli
-
+```
 Ou se utiliza o yarn, pode fazer também:
-
+```
 yarn global add react-native-cli
 ```
 
