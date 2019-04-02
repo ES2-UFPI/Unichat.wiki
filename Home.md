@@ -16,3 +16,5 @@ Precisamos configurar nosso ambiente de desenvolvimento, para isso escolha um do
 * [MacOs](https://github.com/ES2-UFPI/Unichat/wiki/Ambiente-MacOS)
 
 ## Configuração do genymotion
+Genymotion é um emulador android muito utilizado por desenvolvedores de app, é mais leve e mais rapido.
+Siga [esse tutorial](https://github.com/ES2-UFPI/Unichat/wiki/Configurando-o-Genymotion) para aprender como instala-lo e configura-lo.
