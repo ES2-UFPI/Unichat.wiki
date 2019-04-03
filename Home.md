@@ -18,6 +18,7 @@ Precisamos configurar nosso ambiente de desenvolvimento, para isso escolha um do
 ## Configuração do Genymotion
 Genymotion é um emulador android muito utilizado por desenvolvedores de app, é mais leve e mais rapido.
 Siga [esse tutorial](https://github.com/ES2-UFPI/Unichat/wiki/Configurando-o-Genymotion) para aprender como instala-lo e configura-lo.
+***
 
 ## Configuração do dispositivo físico
 Para máquinas que não tem tanto desempenho para rodar o emulador Genymotion, é possível executar o app no seu próprio dispositivo físico. Segue abaixo os tutoriais de acordo com cada sistema operacional:
