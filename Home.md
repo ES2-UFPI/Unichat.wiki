@@ -21,7 +21,4 @@ Siga [esse tutorial](https://github.com/ES2-UFPI/Unichat/wiki/Configurando-o-Gen
 ***
 
 ## Configuração do dispositivo físico
-Para máquinas que não tem tanto desempenho para rodar o emulador Genymotion, é possível executar o app no seu próprio dispositivo físico. Segue abaixo os tutoriais de acordo com cada sistema operacional:
-* [Linux](https://github.com/ES2-UFPI/Unichat/wiki/Configura%C3%A7%C3%A3o-dispositivo-f%C3%ADsico-no-Linux)
-* Windows
-* MacOs
+Para máquinas que não tem tanto desempenho para rodar o emulador Genymotion, é possível executar o app no seu próprio dispositivo físico. Clique [aqui](https://github.com/ES2-UFPI/Unichat/wiki/Configura%C3%A7%C3%A3o-dispositivo-f%C3%ADsico-no-Linux) para acessar o tutorial:
