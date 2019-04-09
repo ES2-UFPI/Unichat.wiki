@@ -23,3 +23,11 @@ Todos os integrantes irão ter o papel de desenvolvedor e dois desses integrante
 | Desenvolvedor e avaliador | João Pedro Chaves | @sosolidkk  |
 | Desenvolvedor             | Max Lima          | @Mex978     |
 | Desenvolvedor             | Evandro Montes    | @mrvan04    |
+
+### História planejada
+
+| Iteração | Caso de Uso | Pontos | Estimativa de produção | Responsável | Finalizada |
+|----------|-------------|--------|------------------------|-------------|------------|
+| 1ª       | UC 1        | 10     | 10 dias                |             |            |
+| 1ª       | UC 2        | 9      | 10 dias                |             |            |
+| 1ª       | UC 3        | 8      | 5 dias                 |             |            |
