@@ -281,3 +281,8 @@ Agora podemos selecionar um todo, para mudar o seu estado para completo ou remov
 <p align="center"><img src="https://user-images.githubusercontent.com/19830660/55838530-2bd23b80-5afb-11e9-8ea9-4c35541169fb.png" /></p>
 
 Isso é apenas 1% do que o react-native pode fazer junto com o firebase para os seus apps. Deixarei alguns links abaixo caso você queira continuar se aventurando nesse mundo do React-native. Lets Code!!
+
+React native official docs - https://facebook.github.io/react-native/docs/getting-started
+React native course - Free - https://www.youtube.com/watch?v=frvXANSaSec
+React native guide - https://www.reactnative.guide
+Code Camp - https://www.freecodecamp.org
