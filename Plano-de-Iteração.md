@@ -16,6 +16,7 @@
 
 ### Pápeis
 Todos os integrantes irão ter o papel de desenvolvedor e dois desses integrantes também terão o papel de avaliar os código que possívelmente irão para a branch master.
+
 | Papel                     | Nome              | Github      |
 |---------------------------|-------------------|-------------|
 | Desenvolvedor e avaliador | José Chaves Neto  | @netochaves |
