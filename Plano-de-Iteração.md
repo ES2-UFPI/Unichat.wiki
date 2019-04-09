@@ -11,7 +11,7 @@
 |--------------------|------------|
 | Número da iteração | 1          |
 | Data de Início     | 09/04/2019 |
-| Data de Término    | 21/04/2019 |
+| Data de Término    | 24/04/2019 |
 | Duração            | 15 dias    |
 
 ## Pápeis
