@@ -28,7 +28,7 @@ Todos os integrantes irão ter o papel de desenvolvedor e dois desses integrante
 
 | Iteração | Caso de Uso | Pontos | Responsável | Finalizada |
 |----------|-------------|--------|-------------|------------|
-| 1ª       | Criar o  componente mensagem                                       |  |  | Não        |
+| 1ª       | Criar o  componente mensagem                                       |  |  |<ul><li>[ ] </li></ul>     |
 | 1ª       | Criar a tela de conversas                                          |  |  | Não        |
 | 1ª       | Configurar o firebase firestone no projeto                         |  |  | Não        |
 | 1ª       | Criar a função que envia a mensagem para o servidor                |  |  | Não        |
