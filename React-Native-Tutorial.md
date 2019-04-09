@@ -83,9 +83,9 @@ import { ScrollView, View, Text, TextInput, Button } from 'react-native'
 ```
 Com isso rode o comando `react-native run-android` e você deverá ver uma tela como a seguinte:
 
-![](https://user-images.githubusercontent.com/19830660/55833821-d1cb7900-5aee-11e9-960c-71a53541ff23.png)
+<p align="center"> <img src="https://user-images.githubusercontent.com/19830660/55833821-d1cb7900-5aee-11e9-960c-71a53541ff23.png" /> </p>
 
-Agora precisamos pegar o texto digitado no textInput para que possamos enviar o valor para o cloud Firestore quando o botão for pressionado.
+Agora precisamos pegar o texto digitado no `textInput` para que possamos enviar o valor para o cloud Firestore quando o botão for pressionado.
 
 Adicione o state para o construtor:
 
@@ -98,5 +98,186 @@ constructor() {
     };
 }
 ```
+Adicione o método `updateTextInput()` para atualizar o state quando o valor de `textInput` for alterado
 
+```js
+updateTextInput(value) {
+    this.setState({ textInput: value });
+}
+```
+Adicione as seguintes propriedades no `TextInput` para que quando o seu valor for alterado acione o metodo `updateTextInput()`
 
+```js
+<TextInput
+    placeholder={'Add TODO'}
+    value={this.state.textInput}
+    onChangeText={(text) => this.updateTextInput(text)}
+/>
+```
+Mude o valor da propriedade `disabled` para que o botão seja ativado baseado no valor do campo `textInput`
+
+```js
+<Button
+    title={'Add TODO'}
+    disabled={!this.state.textInput.length}
+    onPress={() => {}}
+/>
+```
+Seu app agora deve responder as mudanças no texto:
+
+<p align="center"><img src="https://user-images.githubusercontent.com/19830660/55835066-9b432d80-5af1-11e9-88f2-f9c9b284d74e.png" /></p>
+
+## Adicionando um novo documento
+Para adicionar um novo documento para a coleção, nós podemos chamar o método add na referência da coleção. Vamos criar um método `addTodo()` para adicionar o todo.
+
+```js
+addTodo() {
+  this.ref.add({
+    title: this.state.textInput,
+    complete: false,
+  });
+  this.setState({
+    textInput: '',
+  });
+}
+```
+
+Vamos configurar o botão para acionar o método
+
+```js
+<Button
+    title={'Add TODO'}
+    disabled={!this.state.textInput.length}
+    onPress={() => this.addTodo()}
+/>
+```
+Quando o botão é pressionado o novo todo é enviado ao Cloud Firestore e adicionado na coleção. Então resetamos o valor de `TextInput` no `state`. O método add é assincrono e retorna uma [Referência de Documento](https://firebase.google.com/docs/reference/js/firebase.firestore.DocumentReference) de uma promise se requerido.
+
+<p align="center"><img src="https://user-images.githubusercontent.com/19830660/55836354-a9467d80-5af4-11e9-9b7c-94e644be524a.png" /></p>
+<p align="center" size="10">O novo documento adicionado no cloud firestore</p>
+
+## Escutando atualizações na coleção
+Já conseguimos adicionar todos a nossa coleção, mas agora precisamos mostrar esses todos na tela do app. Cloud firestore oferece dois métodos para isso, `get()` que retorna os documentos de uma vez e `onSnapshot()` que fornece autalizações em tempo real quando um documento é alterado na coleção (adição, remoção e update). Para o nosso TODO app, nós queremos resultados em tempo real, então vamos implementar isso.
+
+Adicione um `loading` e `todos` ao componente.
+
+```js
+constructor() {
+    super();
+    this.ref = firebase.firestore().collection('todos');
+    this.unsubscribe = null;
+    this.state = {
+        textInput: '',
+        loading: true,
+        todos: [],
+    };
+}
+```
+Nós precisamos de um `loading` para indicar para o usuário que a primeira conexão com o cloud firestore ainda não foi completada. Também adicionamos um `unsubscribe` atributo ao `state` que iremos ver o uso mais a frente.
+
+Agora, iremos criar o método que fica escutando por alterações e fazer a iteração em cada documento, esse método ficará dentro do método de ciclo de vida `componentDidMount()`, este método será acionado toda vez que o componente for montado e isso acontece a cada vez que o `state` é atualizado. Para saber mais sobre os métodos de ciclo de vida, veja: https://reactjs.org/docs/state-and-lifecycle.html
+
+```js
+componentDidMount() {
+    this.unsubscribe = this.ref.onSnapshot(querySnapshot => {
+      const todos = []
+      querySnapshot.forEach(doc => {
+        const { title, complete } = doc.data()
+        todos.push({
+          key: doc.id,
+          doc,
+          title,
+          complete
+        })
+      })
+      this.setState({ todos, loading: false })
+    })
+  }
+```
+Utilizamos o Snapshot método `forEach` para iterar sobre cada documento na ordem que eles são armazenados no cloud Firestore, guardamos o ID (.id) e os dados (.data) do documento, também guardamos o `DocumentSnapshot` no state para acessar isso diretamente.
+
+Toda vez que um documento for adicionado, alterado ou removido esse método será atualizado e irá atualizar o `state` da aplicação.
+
+## Exibindo os todos
+
+Agora que possuimos os todos carregados no `state` iremos exibi-los na tela. Para isso utilizaremos do componente [FlatList](https://facebook.github.io/react-native/docs/flatlist.html) pois o ScrollView pode causar problemas de performance.
+
+Atualizando o `loading`
+
+```js
+render() {
+  if (this.state.loading) {
+    return null; // or render a loading icon
+  }
+```
+Exibe os todos em uma `FlatList` usando o `todos` state.
+
+```js
+import { FlatList, Button, View, Text, TextInput } from 'react-native';
+import Todo from './Todo'; // we'll create this next
+...
+render() {
+  if (this.state.loading) {
+    return null
+  }
+  return (
+    <View style={{ flex: 1 }}>
+        <FlatList
+          data={this.state.todos}
+          renderItem={({ item }) => <Todo {...item} />}
+        />
+        <TextInput
+            placeholder={'Add TODO'}
+            value={this.state.textInput}
+            onChangeText={(text) => this.updateTextInput(text)}
+        />
+        <Button
+            title={'Add TODO'}
+            disabled={!this.state.textInput.length}
+            onPress={() => this.addTodo()}
+        />
+    </View>
+  )
+}
+```
+Você pode perceber que estamos renderizando um componente Todo para cada item, abaixo estará o código desse componente, percebe-se também que este componente é um `PureComponent` que fornecerá uma grande melhoria de performance pois só será atualizado quando os valores de title e/ou complete serem alterados.
+
+crie o arquivo `Todo.js` na raiz do projeto:
+```js
+import React from 'react';
+import { TouchableHighlight, View, Text } from 'react-native';
+export default class Todo extends React.PureComponent {
+    // toggle a todo as completed or not via update()
+    toggleComplete() {
+        this.props.doc.ref.update({
+            complete: !this.props.complete,
+        });
+    }
+
+    render() {
+        return (
+          <TouchableHighlight
+            onPress={() => this.toggleComplete()}
+          >
+              <View style={{ flex: 1, height: 48, flexDirection: 'row', alignItems: 'center' }}>
+                  <View style={{ flex: 8 }}>
+                      <Text>{this.props.title}</Text>
+                  </View>
+                  <View style={{ flex: 2 }}>
+                      {this.props.complete && (
+                          <Text>COMPLETE</Text>
+                      )}
+                  </View>
+              </View>
+          </TouchableHighlight>
+        )
+    }
+}
+```
+Este componente apenas exibe o titulo do todo e se ele está completo ou não. Ele está dentro de um componente `TouchableHighlight` que irá criar um efeito quando o componente for selecionado, ao acionar o componente podemos pegar a referência do documento diretamente da propriedade `doc` que foi passada anteriormente e atualizar esse documento utilizando do método `update` (Que também é assincrono caso você queira tratar erros).
+
+Agora podemos selecionar um todo, para mudar o seu estado para completo ou remover esse estado, e isso é mostrado em tempo real para o usuário, pois nosso método `subscription` atualiza o `state` toda vez que houver uma alteração no cloud Firestore, cool right?
+
+<p align="center"><img src="https://user-images.githubusercontent.com/19830660/55838530-2bd23b80-5afb-11e9-8ea9-4c35541169fb.png" /></p>
+
+Isso é apenas 1% do que o react-native pode fazer junto com o firebase para os seus apps. Deixarei alguns links abaixo caso você queira continuar se aventurando nesse mundo do React-native. Lets Code!!
