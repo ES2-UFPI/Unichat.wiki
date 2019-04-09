@@ -26,11 +26,21 @@ Todos os integrantes irão ter o papel de desenvolvedor e dois desses integrante
 
 ## História planejada
 
-| Iteração | Caso de Uso | Pontos | Estimativa de produção | Responsável | Finalizada |
-|----------|-------------|--------|------------------------|-------------|------------|
-| 1ª       | UC 1        | 10     | 10 dias                |             |            |
-| 1ª       | UC 2        | 9      | 10 dias                |             |            |
-| 1ª       | UC 3        | 8      | 5 dias                 |             |            |
+| Iteração | Caso de Uso | Pontos | Responsável | Finalizada |
+|----------|-------------|--------|-------------|------------|
+| 1ª       | Criar o  componente mensagem                                       |  |  | Não        |
+| 1ª       | Criar a tela de conversas                                          |  |  | Não        |
+| 1ª       | Configurar o firebase firestone no projeto                         |  |  | Não        |
+| 1ª       | Criar a função que envia a mensagem para o servidor                |  |  | Não        |
+| 1ª       | Receber mensagens do servidor e atualizar dinamicamente na tela    |  |  | Não        |
+| 1ª       | Configurar o projeto para utilizar a API Google Translate          |  |  | Não        |
+| 1ª       | Crie a conexão com a API Google Translate                          |  |  | Não        |
+| 1ª       | Substitua a mensagem traduzida na tela do usuário                  |  |  | Não        |
+| 1ª       | Criar a tela de autenticação                                       |  |  | Não        |
+| 1ª       | Fazer a configuração do firebaseAuth                               |  |  | Não        |
+| 1ª       | Crie a tela de verificação de código e confirmação de autenticação |  |  | Não        |
+| 1ª       | Verificação de código automático                                   |  |  | Não        |
+
 
 ## Retrospectiva
 
