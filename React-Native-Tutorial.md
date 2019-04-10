@@ -1,6 +1,6 @@
 # Introdução
 
-[React Native](https://facebook.github.io/react-native/) é um Framework Javascript desenvolvido pelo Facebook para construção de Apps mobiles nativos. Ele faz uso do Framework [React](https://reactjs.org) e oferece uma grande quantidade de componentes e API's.
+[React Native](https://facebook.github.io/react-native/) é um Framework Javascript desenvolvido pelo Facebook para construção de Apps mobile nativos. Ele faz uso do Framework [React](https://reactjs.org) e oferece uma grande quantidade de componentes e API's.
 
 # To-do App
 Neste tutorial iremos fazer um App simples para registro e visualizações de tarefas, utilizando dos recursos disponibilizados pelo React Native e com o serviço [Cloud Firestore](https://firebase.google.com/docs/firestore/?hl=pt-br).
