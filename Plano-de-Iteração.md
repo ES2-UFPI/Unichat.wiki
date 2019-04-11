@@ -28,10 +28,10 @@ Todos os integrantes irão ter o papel de desenvolvedor e dois desses integrante
 
 | Iteração | Caso de Uso | Pontos | Responsável | Finalizada |
 |----------|-------------|--------|-------------|------------|
-| 1ª       | Criar o  componente mensagem                                       |  |  |<ul><li>[ ] Sim</li></ul>|
-| 1ª       | Criar a tela de conversas                                          |  |  |<ul><li>[ ] Sim</li></ul>|
-| 1ª       | Configurar o firebase firestone no projeto                         |  |  |<ul><li>[ ] Sim</li></ul>|
-| 1ª       | Criar a função que envia a mensagem para o servidor                |  |  |<ul><li>[ ] Sim</li></ul>|
+| 1ª       | Criar o  componente mensagem                                       | 2 |  |<ul><li>[ ] Sim</li></ul>|
+| 1ª       | Criar a tela de conversas                                          | 2 |  |<ul><li>[ ] Sim</li></ul>|
+| 1ª       | Configurar o firebase firestone no projeto                         | 2 |  |<ul><li>[ ] Sim</li></ul>|
+| 1ª       | Criar a função que envia a mensagem para o servidor                | 1 |  |<ul><li>[ ] Sim</li></ul>|
 | 1ª       | Receber mensagens do servidor e atualizar dinamicamente na tela    |  |  |<ul><li>[ ] Sim</li></ul>|
 | 1ª       | Configurar o projeto para utilizar a API Google Translate          |  |  |<ul><li>[ ] Sim</li></ul>|
 | 1ª       | Crie a conexão com a API Google Translate                          |  |  |<ul><li>[ ] Sim</li></ul>|
