@@ -43,9 +43,9 @@ Todos os integrantes irão ter o papel de desenvolvedor e dois desses integrante
 | 1ª       | Verificação de código automático                                   | - |  |<ul><li>[x] Sim</li></ul>|
 
 
-## Sprint Review:
+## Sprint Review
 
-### - Planejamento:
+### Planejamento
 * Criar o componente mensagem
 * Criar a tela de conversas
 * Configurar o firebase firestone no projeto
@@ -58,11 +58,11 @@ Todos os integrantes irão ter o papel de desenvolvedor e dois desses integrante
 * Fazer a configuração do firebaseAuth
 * Crie a tela de verificação de código e confirmação de autenticação
 * Verificação de código automático
-### - Implementado:
+### Implementado:
 *  Todas as tarefas definidas para essa iteração foram implementadas com sucesso
 
-## Sprint Retrospective:
-### - Problemas:
+## Sprint Retrospective
+### Problemas
 * Conflitos
 * Nem todo mundo deveria ser contribuidor o projeto
 * Processo de revisão muito custoso
@@ -70,7 +70,7 @@ Todos os integrantes irão ter o papel de desenvolvedor e dois desses integrante
 * Algumas Pull Requests que não estavam totalmente completas foram aceitas
 * Deveria haver melhor gestão do progresso de trabalho
 * Com relação a instalação das ferramentas
-### - Ações:
+### Ações
 * Definir mais avaliadores
 * Definir prazos para as atividades/tarefas
 * Ser mais humilde e pedir ajuda dos colegas ao ter dificuldades em uma implementação
