@@ -3,6 +3,7 @@
 | Data      | Versão | Descrição                      | Ator             |
 |-----------|--------|--------------------------------|------------------|
 | 9/04/2019 | 0.1    | Definição da primeira iteração | José Chaves Neto |
+| 24/04/2019 | 0.2    | Definição do Sprint Review e Sprint Retrospective da 1º Iteração | Max Nícolas de Oliveira Lima |
 
 # 1ª Iteração
 
@@ -42,10 +43,39 @@ Todos os integrantes irão ter o papel de desenvolvedor e dois desses integrante
 | 1ª       | Verificação de código automático                                   | - |  |<ul><li>[x] Sim</li></ul>|
 
 
-## Retrospectiva
+## Sprint Review:
 
-### O que foi feito?
+### - Planejamento:
+* Criar o componente mensagem
+* Criar a tela de conversas
+* Configurar o firebase firestone no projeto
+* Criar a função que envia a mensagem para o servidor
+* Receber mensagens do servidor e atualizar dinamicamente na tela
+* Configurar o projeto para utilizar a API Google Translate
+* Crie a conexão com a API Google Translate
+* Substitua a mensagem traduzida na tela do usuário
+* Criar a tela de autenticação
+* Fazer a configuração do firebaseAuth
+* Crie a tela de verificação de código e confirmação de autenticação
+* Verificação de código automático
+### - Implementado:
+*  Todas as tarefas definidas para essa iteração foram implementadas com sucesso
 
-### O que não foi feito?
-
-### Dificuldades
+## Sprint Retrospective:
+### - Problemas:
+* Conflitos
+* Nem todo mundo deveria ser contribuidor o projeto
+* Processo de revisão muito custoso
+* Descrição das tarefas muito pobre
+* Algumas Pull Requests que não estavam totalmente completas foram aceitas
+* Deveria haver melhor gestão do progresso de trabalho
+* Com relação a instalação das ferramentas
+### - Ações:
+* Definir mais avaliadores
+* Definir prazos para as atividades/tarefas
+* Ser mais humilde e pedir ajuda dos colegas ao ter dificuldades em uma implementação
+* Ser mais sincero em apontar problemas no projeto como um todo
+* Revisar o código antes de dar uma Pull Request
+* Comunicação ao resolver conflitos
+* Descrever melhor as tarefas
+* Implementar integração continua
