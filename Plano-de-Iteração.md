@@ -58,7 +58,7 @@ Todos os integrantes irão ter o papel de desenvolvedor e dois desses integrante
 * Fazer a configuração do firebaseAuth
 * Crie a tela de verificação de código e confirmação de autenticação
 * Verificação de código automático
-### Implementado:
+### Implementado
 *  Todas as tarefas definidas para essa iteração foram implementadas com sucesso
 
 ## Sprint Retrospective
