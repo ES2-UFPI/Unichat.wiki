@@ -33,13 +33,13 @@ Todos os integrantes irão ter o papel de desenvolvedor e dois desses integrante
 | 1ª       | Configurar o firebase firestone no projeto                         | 2 | @sosolidkk |<ul><li>[x] Sim</li></ul>|
 | 1ª       | Criar a função que envia a mensagem para o servidor                | 1 | @sosolidkk,@mrvan04 |<ul><li>[x] Sim</li></ul>|
 | 1ª       | Receber mensagens do servidor e atualizar dinamicamente na tela    | 1 | @Mex978 |<ul><li>[x] Sim</li></ul>|
-| 1ª       | Configurar o projeto para utilizar a API Google Translate          | 1 | @netochaves |<ul><li>[ ] Sim</li></ul>|
-| 1ª       | Crie a conexão com a API Google Translate                          | 2 | @netochaves |<ul><li>[ ] Sim</li></ul>|
-| 1ª       | Substitua a mensagem traduzida na tela do usuário                  | 3 | @sosolidkk |<ul><li>[ ] Sim</li></ul>|
+| 1ª       | Configurar o projeto para utilizar a API Google Translate          | 1 | @netochaves |<ul><li>[x] Sim</li></ul>|
+| 1ª       | Crie a conexão com a API Google Translate                          | 2 | @netochaves |<ul><li>[x] Sim</li></ul>|
+| 1ª       | Substitua a mensagem traduzida na tela do usuário                  | 3 | @sosolidkk |<ul><li>[x] Sim</li></ul>|
 | 1ª       | Criar a tela de autenticação                                       | 3 | @sosolidkk |<ul><li>[x] Sim</li></ul>|
 | 1ª       | Fazer a configuração do firebaseAuth                               | 1 | @sosolidkk |<ul><li>[x] Sim</li></ul>|
 | 1ª       | Crie a tela de verificação de código e confirmação de autenticação | 3 | @Mex978 |<ul><li>[x] Sim</li></ul>|
-| 1ª       | Verificação de código automático                                   | - |  |<ul><li>[ ] Sim</li></ul>|
+| 1ª       | Verificação de código automático                                   | - |  |<ul><li>[x] Sim</li></ul>|
 
 
 ## Retrospectiva
