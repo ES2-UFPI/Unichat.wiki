@@ -111,7 +111,7 @@ Todos os integrantes irão ter o papel de desenvolvedor e três desses integrant
 | 2ª       | Listar dinamicamente os contatos na tela de contatos                            | 2 | @Mex978 |<ul><li>[ ] </li></ul>|
 | 2ª       | Criar tela de conversas                                                         | 1 | @Mex978 |<ul><li>[ ] </li></ul>|
 | 2ª       | Criar função que inicia uma conversa                                            | 3 | @netochaves |<ul><li>[ ] </li></ul>|
-| 2ª       | Gestão de conversas                      									     | 2 | @sosolidkk |<ul><li>[ ] </li></ul>|
+| 2ª       | Excluir conversas                      									     | 2 | @sosolidkk |<ul><li>[ ] </li></ul>|
 | 2ª       | Alterar componente mensagem com a opção de ver língua original                  | 1 | @mrvan04 |<ul><li>[ ] </li></ul>|
 | 2ª       | Criar função que recupera mensagem original do servidor                         | 2 | @Mex978 |<ul><li>[ ] </li></ul>|
 | 2ª       | Atualizar conteúdo da mensagem com linguagem traduzida pela linguagem original  | 1 | @netochaves |<ul><li>[ ] </li></ul>|
