@@ -14,6 +14,7 @@
 | Número da iteração | 1          |
 | Data de Início     | 09/04/2019 |
 | Data de Término    | 24/04/2019 |
+| Total de Pontos    | 21 pontos  |
 | Duração            | 15 dias    |
 
 ## Pápeis
@@ -89,6 +90,7 @@ Todos os integrantes irão ter o papel de desenvolvedor e dois desses integrante
 | Número da iteração | 2          |
 | Data de Início     | 25/04/2019 |
 | Data de Término    | 09/05/2019 |
+| Total de Pontos    | 18 pontos  |
 | Duração            | 15 dias    |
 
 ## Papeis
