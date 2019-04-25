@@ -92,7 +92,7 @@ Todos os integrantes irão ter o papel de desenvolvedor e dois desses integrante
 | Duração            | 15 dias    |
 
 ## Papeis
-Todos os integrantes irão ter o papel de desenvolvedor e dois desses integrantes também terão o papel de avaliar os códigos que possivelmente irão para a Branch Master.
+Todos os integrantes irão ter o papel de desenvolvedor e três desses integrantes também terão o papel de avaliar os códigos que possivelmente irão para a Branch Master.
 
 | Papel                     | Nome              | Github      |
 |---------------------------|-------------------|-------------|
@@ -105,7 +105,7 @@ Todos os integrantes irão ter o papel de desenvolvedor e dois desses integrante
 
 | Iteração | Caso de Uso | Pontos | Responsável | Finalizada |
 |----------|-------------|--------|-------------|------------|
-| 2ª       | Tela com cadastro de informações do usuario                                     | 2 | @mrvan04 |<ul><li>[ ] </li></ul>|
+| 2ª       | Tela com cadastro de informações do usuário                                     | 2 | @mrvan04 |<ul><li>[ ] </li></ul>|
 | 2ª       | Criar tela de contatos                                                          | 2 | @sosolidkk |<ul><li>[ ] </li></ul>|
 | 2ª       | Criar função que sincroniza todos os contatos do celular                        | 2 | @netochaves |<ul><li>[ ] </li></ul>|
 | 2ª       | Listar dinamicamente os contatos na tela de contatos                            | 2 | @Mex978 |<ul><li>[ ] </li></ul>|
