@@ -4,6 +4,7 @@
 |-----------|--------|--------------------------------|------------------|
 | 9/04/2019 | 0.1    | Definição da primeira iteração | José Chaves Neto |
 | 24/04/2019 | 0.2    | Definição do Sprint Review e Sprint Retrospective da 1º Iteração | Max Nícolas de Oliveira Lima |
+| 24/04/2019 | 0.3    | Definição da segunda iteração | Max Nícolas de Oliveira Lima |
 
 # 1ª Iteração
 
@@ -79,3 +80,38 @@ Todos os integrantes irão ter o papel de desenvolvedor e dois desses integrante
 * Comunicação ao resolver conflitos
 * Descrever melhor as tarefas
 * Implementar integração continua
+
+# 2ª Iteração
+
+## Informações básicas
+| Descrição          | Valor      |
+|--------------------|------------|
+| Número da iteração | 2          |
+| Data de Início     | 25/04/2019 |
+| Data de Término    | 09/05/2019 |
+| Duração            | 15 dias    |
+
+## Papeis
+Todos os integrantes irão ter o papel de desenvolvedor e dois desses integrantes também terão o papel de avaliar os códigos que possivelmente irão para a Branch Master.
+
+| Papel                     | Nome              | Github      |
+|---------------------------|-------------------|-------------|
+| Desenvolvedor e avaliador | José Chaves Neto  | @netochaves |
+| Desenvolvedor e avaliador | João Pedro Chaves | @sosolidkk  |
+| Desenvolvedor e avaliador | Max Lima          | @Mex978     |
+| Desenvolvedor             | Evandro Montes    | @mrvan04    |
+
+## História planejada
+
+| Iteração | Caso de Uso | Pontos | Responsável | Finalizada |
+|----------|-------------|--------|-------------|------------|
+| 2ª       | Tela com cadastro de informações do usuario                                     | 2 | @mrvan04 |<ul><li>[ ] </li></ul>|
+| 2ª       | Criar tela de contatos                                                          | 2 | @sosolidkk |<ul><li>[ ] </li></ul>|
+| 2ª       | Criar função que sincroniza todos os contatos do celular                        | 2 | @netochaves |<ul><li>[ ] </li></ul>|
+| 2ª       | Listar dinamicamente os contatos na tela de contatos                            | 2 | @Mex978 |<ul><li>[ ] </li></ul>|
+| 2ª       | Criar tela de conversas                                                         | 1 | @Mex978 |<ul><li>[ ] </li></ul>|
+| 2ª       | Criar função que inicia uma conversa                                            | 3 | @netochaves |<ul><li>[ ] </li></ul>|
+| 2ª       | Gestão de conversas                      									     | 2 | @sosolidkk |<ul><li>[ ] </li></ul>|
+| 2ª       | Alterar componente mensagem com a opção de ver língua original                  | 1 | @mrvan04 |<ul><li>[ ] </li></ul>|
+| 2ª       | Criar função que recupera mensagem original do servidor                         | 2 | @Mex978 |<ul><li>[ ] </li></ul>|
+| 2ª       | Atualizar conteúdo da mensagem com linguagem traduzida pela linguagem original  | 1 | @netochaves |<ul><li>[ ] </li></ul>|
