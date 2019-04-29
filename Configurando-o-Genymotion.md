@@ -38,7 +38,7 @@ Selecione a opção "Use custom Android SDK tools" e coloque o caminho do SDK An
 
 Agora feche a tela de configurações e volte para a tela inicial, você verá diversos templates de dispositivos, escolha o de sua preferência e clique nele.
 
-https://user-images.githubusercontent.com/19830660/55296429-a4484680-53ef-11e9-9d21-9c61e9ae1857.png
+![](https://user-images.githubusercontent.com/19830660/55296429-a4484680-53ef-11e9-9d21-9c61e9ae1857.png)
 
 Será pedido um nome para o emulador, preencha e clique em instalar. Aguarde o download das dependências, ao finalizar o processo de download você verá o emulador na lista de dispositivos instalados.
 
