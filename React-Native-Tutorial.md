@@ -278,7 +278,7 @@ Este componente apenas exibe o titulo do todo e se ele está completo ou não. E
 
 Agora podemos selecionar um todo, para mudar o seu estado para completo ou remover esse estado, e isso é mostrado em tempo real para o usuário, pois nosso método `subscription` atualiza o `state` toda vez que houver uma alteração no Cloud Firestore, _cool right?_
 
-<p align="center"><img src="https://user-images.githubusercontent.com/19830660/55838530-2bd23b80-5afb-11e9-8ea9-4c35541169fb.png" /></p>
+<p align="center">< src="https://user-images.githubusercontent.com/19830660/55838530-2bd23b80-5afb-11e9-8ea9-4c35541169fb.png" /></p>
 
 Isso é apenas 1% do que o react-native pode fazer junto com o Firebase para os seus Apps. Deixarei alguns links abaixo caso você queira continuar se aventurando nesse mundo do React-native. _Let's Code!!_
 
