@@ -108,7 +108,7 @@ Todos os integrantes irão ter o papel de desenvolvedor e três desses integrant
 | Iteração | Caso de Uso | Pontos | Responsável | Finalizada |
 |----------|-------------|--------|-------------|------------|
 | 2ª       | Tela com cadastro de informações do usuário                                     | 2 | @mrvan04 |<ul><li>[ ] </li></ul>|
-| 2ª       | Criar tela de contatos                                                          | 2 | @sosolidkk |<ul><li>[ ] </li></ul>|
+| 2ª       | Criar tela de contatos                                                          | 2 | @sosolidkk |<ul><li>[X] Sim </li></ul>|
 | 2ª       | Criar função que sincroniza todos os contatos do celular                        | 2 | @netochaves |<ul><li>[ ] </li></ul>|
 | 2ª       | Listar dinamicamente os contatos na tela de contatos                            | 2 | @Mex978 |<ul><li>[ ] </li></ul>|
 | 2ª       | Criar tela de conversas                                                         | 1 | @Mex978 |<ul><li>[ ] </li></ul>|
