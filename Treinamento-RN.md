@@ -28,6 +28,8 @@ Parece complicado mas só parece mesmo, Quando aparecer mensagens desse tipo pre
 Esse erro é parecido com o anterior mas com algumas diferenças, primeiro ele informa a linha do arquivo que está gerando o erro: `lineNumber: 40`, ele também diz o arquivo: `fileName: src/Screens/main.js` e por fim a menssagem `SyntaxError:JSX Attributes must only be assigned a non-empty expression`, esta mensagem diz que atributos JSX não podem conter valores vazios, então vamos até a linha 40 do main.js para verificar se algum atributo dessa linha está vazio, por exemplo `completed={}`, basta corrigir.
 
 Espero que isso tenha ajudado a entender um pouco mais as mensagens de erros do RN e como resolver esss erros, caso isso não seja suficiente para resolver o seu erro, pode me mandar uma mensagem que tentaremos resolver. Lembrem-se também do nosso amigo [Google](https://www.google.com) é um ótimo lugar pra encontrar soluções de erros, provavelmente alguém já teve o mesmo erro que você :smile:.
+## TIPS
+* Ás vezes quando você tem certeza de que corrigiu um erro mas ele continua, tente rebuildar o app.
 
 # Desafios
 Aqui vai alguns desafios para quem deseja continuar estudando React Native.
