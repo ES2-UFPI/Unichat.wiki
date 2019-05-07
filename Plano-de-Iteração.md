@@ -5,7 +5,9 @@
 | 9/04/2019 | 0.1    | Definição da primeira iteração | José Chaves Neto |
 | 24/04/2019 | 0.2    | Definição do Sprint Review e Sprint Retrospective da 1º Iteração | Max Nícolas de Oliveira Lima |
 | 24/04/2019 | 0.3    | Definição da segunda iteração | Max Nícolas de Oliveira Lima |
-| 03/05/2019 | 0.4    | Quebra de uma das atividades  | Max Nícolas de Oliveira LIma |
+| 03/05/2019 | 0.4    | Quebra de uma das atividades  | Max Nícolas de Oliveira Lima |
+| 07/05/2019 | 0.5    | Quebra de uma das atividades  | Max Nícolas de Oliveira Lima |
+
 
 # 1ª Iteração
 
@@ -91,7 +93,7 @@ Todos os integrantes irão ter o papel de desenvolvedor e dois desses integrante
 | Número da iteração | 2          |
 | Data de Início     | 25/04/2019 |
 | Data de Término    | 09/05/2019 |
-| Total de Pontos    | 21 pontos  |
+| Total de Pontos    | 24 pontos  |
 | Duração            | 15 dias    |
 
 ## Papeis
@@ -119,3 +121,4 @@ Todos os integrantes irão ter o papel de desenvolvedor e três desses integrant
 | 2ª       | Alterar componente mensagem com a opção de ver língua original                  | 1 | @mrvan04 |<ul><li>[ ] </li></ul>|
 | 2ª       | Criar função que recupera mensagem original do servidor                         | 2 | @sosolidkk |<ul><li>[X] Sim </li></ul>|
 | 2ª       | Atualizar conteúdo da mensagem com linguagem traduzida pela linguagem original  | 1 | @mrvan04 |<ul><li>[ ] </li></ul>|
+| 2ª       | Fluxo do programa + funcionalidades adicionais   | 1 | @sosolidkk |<ul><li>[X] Sim </li></ul>|
