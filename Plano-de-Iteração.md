@@ -9,6 +9,7 @@
 | 07/05/2019 | 0.5 | Quebra de uma das atividades  | Max Nícolas de Oliveira Lima |
 | 09/05/2019 | 0.6 | Definição do Sprint Review e Sprint Retrospective da 2ª Iteração | João Pedro Chaves de Lima |
 | 09/05/2019 | 0.7 | Definição da terceira iteração | João Pedro Chaves de Lima |
+| 11/05/2019 | 0.8 | Adição de uma atividade       | João Pedro Chaves de Lima |
 
 # 1ª Iteração
 
@@ -158,7 +159,7 @@ Todos os integrantes irão ter o papel de desenvolvedor e três desses integrant
 | Número da iteração | 3          |
 | Data de Início     | 14/05/2019 |
 | Data de Término    | 28/05/2019 |
-| Total de Pontos    | 29 pontos  |
+| Total de Pontos    | 33 pontos  |
 | Duração            | 14 dias    |
 ## Papéis
 Todos os integrantes irão ter o papel de desenvolvedor e três desses integrantes também terão o papel de avaliar os código que possívelmente irão para a branch master.
@@ -184,3 +185,4 @@ Todos os integrantes irão ter o papel de desenvolvedor e três desses integrant
 | 3ª | Pesquisar contatos | 3 | Neto Chaves |<ul><li>[ ] Sim </li></ul>|
 | 3ª | Pesquisar convesar | 3 | Neto Chaves |<ul><li>[ ] Sim </li></ul>|
 | 3ª | Tela de edição de dados do usuário | 4 | Evandro Júnior |<ul><li>[ ] Sim </li></ul>|
+| 3ª | Última mensagem da conversa | 4 | Max Nícolas | <ul><li>[ ] Sim </li></ul> |
