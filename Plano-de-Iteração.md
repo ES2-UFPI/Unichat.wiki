@@ -160,7 +160,7 @@ Todos os integrantes irão ter o papel de desenvolvedor e três desses integrant
 | Número da iteração | 3          |
 | Data de Início     | 14/05/2019 |
 | Data de Término    | 28/05/2019 |
-| Total de Pontos    | 33 pontos  |
+| Total de Pontos    | 36 pontos  |
 | Duração            | 14 dias    |
 ## Papéis
 Todos os integrantes irão ter o papel de desenvolvedor e três desses integrantes também terão o papel de avaliar os código que possívelmente irão para a branch master.
