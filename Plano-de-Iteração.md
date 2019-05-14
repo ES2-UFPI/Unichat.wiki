@@ -9,7 +9,8 @@
 | 07/05/2019 | 0.5 | Quebra de uma das atividades  | Max Nícolas de Oliveira Lima |
 | 09/05/2019 | 0.6 | Definição do Sprint Review e Sprint Retrospective da 2ª Iteração | João Pedro Chaves de Lima |
 | 09/05/2019 | 0.7 | Definição da terceira iteração | João Pedro Chaves de Lima |
-| 11/05/2019 | 0.8 | Adição de uma atividade       | João Pedro Chaves de Lima |
+| 11/05/2019 | 0.8 | Adição de uma atividade        | João Pedro Chaves de Lima |
+| 14/05/2019 | 0.9 | Adição de uma atividade        | João Pedro Chaves de Lima |
 
 # 1ª Iteração
 
@@ -186,3 +187,4 @@ Todos os integrantes irão ter o papel de desenvolvedor e três desses integrant
 | 3ª | Pesquisar convesar | 3 | Neto Chaves |<ul><li>[ ] Sim </li></ul>|
 | 3ª | Tela de edição de dados do usuário | 4 | Evandro Júnior |<ul><li>[ ] Sim </li></ul>|
 | 3ª | Última mensagem da conversa | 4 | Max Nícolas | <ul><li>[ ] Sim </li></ul> |
+| 3ª | Receber mensagem quando não possuir o contato do usuário | 3 | José Chaves | <ul><li>[ ] Sim </li></ul> |
