@@ -13,9 +13,8 @@
 | 14/05/2019 | 0.9    | Adição de uma atividade                                          | João Pedro Chaves de Lima    |
 | 21/05/2019 | 0.10   | Adição de atividades                                             | João Pedro Chaves de Lima    |
 | 27/05/2019 | 0.11   | Adição de atividades e correção de erros de digitação            | João Pedro Chaves de Lima    |
-| 28/05/2019 | 0.12   | Fechamento parcial da iteração III            | João Pedro Chaves de Lima    |
-| 28/05/2019 | 0.13   | Correção de erro de digitação            | João Pedro Chaves de Lima    |
-
+| 28/05/2019 | 0.12   | Fechamento parcial da iteração III                               | João Pedro Chaves de Lima    |
+| 28/05/2019 | 0.13   | Correção de erro de digitação                                    | João Pedro Chaves de Lima    |
 
 # 1ª Iteração
 
@@ -210,25 +209,59 @@ Todos os integrantes irão ter o papel de desenvolvedor e três desses integrant
 | 3ª       | Visto por último de um usuário                                 | 5      | Max Nícolas    | <ul><li>[X] Sim </li></ul> |
 | 3ª       | Número de mensagens não lidas em uma conversa                  | 4      | Max Nícolas    | <ul><li>[X] Sim </li></ul> |
 | 3ª       | Pesquisar contatos                                             | 3      | Neto Chaves    | <ul><li>[X] Sim </li></ul> |
-| 3ª       | Pesquisar conversas                                             | 3      | Neto Chaves    | <ul><li>[X] Sim </li></ul> |
+| 3ª       | Pesquisar conversas                                            | 3      | Neto Chaves    | <ul><li>[X] Sim </li></ul> |
 | 3ª       | Tela de edição de dados do usuário                             | 4      | Max Nícolas    | <ul><li>[X] Sim </li></ul> |
 | 3ª       | Última mensagem da conversa                                    | 4      | Max Nícolas    | <ul><li>[X] Sim </li></ul> |
 | 3ª       | Receber mensagem quando não possuir o contato do usuário       | 3      | José Chaves    | <ul><li>[X] Sim </li></ul> |
 | 3ª       | Exibir perfil do usuário em uma conversa                       | 2      | Evandro Júnior | <ul><li>[X] Sim </li></ul> |
 | 3ª       | Criar tela de seleção de idiomas                               | 3      | João Pedro     | <ul><li>[X] Sim </li></ul> |
 | 3ª       | Remoção da biblioteca de máscara                               | 2      | Max Nícolas    | <ul><li>[X] Sim </li></ul> |
------------------------------
+
+---
+
+## Sprint Review
+
+### Planejado
+
+- Criar tela de configuração
+- Setar um idioma nativo para um usuário
+- Traduzir a mensagem de acordo com o idioma setado pelo usuário
+- Visto por último de um usuário
+- Push notification - enable/disable (Tela de configuração)
+- Botão de deslogar (Apenas para teste)
+- Número mensagens não lida em uma conversa
+- Barra de pesquisar conversas e contatos
+- Exibir perfil de usuário
+- Editar pefil na configuração
+
+### Implementado
+
+- Todas as tarefas definidas para essa iteração foram implementadas com sucesso. Com exceção das features: botão de deslogar e Push notification - enable/disable que não ficaram completas
+
+### Sprint Retrospective
+
+### Problemas
+
+- Descrição das pull requests muito pobre
+- Curto período de iteração devido a conflitos com obrigações na própria universidade, pois o período de desenvolvimento tinha que ser dividido com outras tarefas
+- Maior discussão entre os membros de equipe antes de realizar determinada tarefa para evitar possíveis conflitos/erros
+
+### Ações
+
+- Melhor gerenciamento do tempo individual para não atrasar tanto na iteração quanto em outros ambiente
+- Melhor descrição do que foi feito nas pull requests
+
 # 4ª Iteração
 
 ## Informações básicas
 
-| Descrição          | Valor      |
-| ------------------ | ---------- |
-| Número da iteração | 4          |
-| Data de Início     | 04/06/2019 |
-| Data de Término    | 19/05/2019 |
-| Total de Pontos    | não definido  |
-| Duração            | 15 dias    |
+| Descrição          | Valor        |
+| ------------------ | ------------ |
+| Número da iteração | 4            |
+| Data de Início     | 04/06/2019   |
+| Data de Término    | 18/05/2019   |
+| Total de Pontos    | não definido |
+| Duração            | 14 dias      |
 
 ## Papéis
 
@@ -243,19 +276,19 @@ Todos os integrantes irão ter o papel de desenvolvedor e três desses integrant
 
 ## Histórias planejadas
 
-| Iteração | Caso de Uso                                                    | Pontos | Responsável    | Finalizada                 |
-| -------- | -------------------------------------------------------------- | ------ | -------------- | -------------------------- |
-| 4ª       | não definido                                    | não definido      | não definido     | <ul><li>[ ] Sim </li></ul> |
-| 4ª       | não definido | não definido      | não definido    | <ul><li>[ ] Sim </li></ul> |
-| 4ª       | não definido                                             | não definido      | não definido    | <ul><li>[ ] Sim </li></ul> |
-| 4ª       | não definido                      |não definido     | não definido | <ul><li>[ ] Sim </li></ul> |
-| 4ª       | não definido                               | não definido    | não definido   | <ul><li>[ ] Sim </li></ul> |
-| 4ª       | não definido                 | não definido      | não definido    | <ul><li>[ ] Sim </li></ul> |
-| 4ª       | não definido                                           |não definido     | não definido   | <ul><li>[ ] Sim </li></ul> |
-| 4ª       | não definido                                            | não definido      | não definido    | <ul><li>[ ] Sim </li></ul> |
-| 4ª       | não definido                            |não definido     | não definido    | <ul><li>[ ] Sim </li></ul> |
-| 4ª       | não definido                                  | não definido     | não definido    | <ul><li>[ ] Sim </li></ul> |
-| 4ª       | não definido      |não definido    | não definido   | <ul><li>[ ] Sim </li></ul> |
-| 4ª       | não definido                      | não definido      | não definido | <ul><li>[ ] Sim </li></ul> |
-| 4ª       | não definido                           | não definido     | não definido    | <ul><li>[ ] Sim </li></ul> |
-| 4ª       | não definido                           | não definido     | não definido    | <ul><li>[ ] Sim </li></ul> |
+| Iteração | Caso de Uso  | Pontos       | Responsável  | Finalizada                 |
+| -------- | ------------ | ------------ | ------------ | -------------------------- |
+| 4ª       | não definido | não definido | não definido | <ul><li>[ ] Sim </li></ul> |
+| 4ª       | não definido | não definido | não definido | <ul><li>[ ] Sim </li></ul> |
+| 4ª       | não definido | não definido | não definido | <ul><li>[ ] Sim </li></ul> |
+| 4ª       | não definido | não definido | não definido | <ul><li>[ ] Sim </li></ul> |
+| 4ª       | não definido | não definido | não definido | <ul><li>[ ] Sim </li></ul> |
+| 4ª       | não definido | não definido | não definido | <ul><li>[ ] Sim </li></ul> |
+| 4ª       | não definido | não definido | não definido | <ul><li>[ ] Sim </li></ul> |
+| 4ª       | não definido | não definido | não definido | <ul><li>[ ] Sim </li></ul> |
+| 4ª       | não definido | não definido | não definido | <ul><li>[ ] Sim </li></ul> |
+| 4ª       | não definido | não definido | não definido | <ul><li>[ ] Sim </li></ul> |
+| 4ª       | não definido | não definido | não definido | <ul><li>[ ] Sim </li></ul> |
+| 4ª       | não definido | não definido | não definido | <ul><li>[ ] Sim </li></ul> |
+| 4ª       | não definido | não definido | não definido | <ul><li>[ ] Sim </li></ul> |
+| 4ª       | não definido | não definido | não definido | <ul><li>[ ] Sim </li></ul> |
