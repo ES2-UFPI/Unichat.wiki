@@ -217,3 +217,45 @@ Todos os integrantes irão ter o papel de desenvolvedor e três desses integrant
 | 3ª       | Exibir perfil do usuário em uma conversa                       | 2      | Evandro Júnior | <ul><li>[X] Sim </li></ul> |
 | 3ª       | Criar tela de seleção de idiomas                               | 3      | João Pedro     | <ul><li>[X] Sim </li></ul> |
 | 3ª       | Remoção da biblioteca de máscara                               | 2      | Max Nícolas    | <ul><li>[X] Sim </li></ul> |
+-----------------------------
+# 4ª Iteração
+
+## Informações básicas
+
+| Descrição          | Valor      |
+| ------------------ | ---------- |
+| Número da iteração | 4          |
+| Data de Início     | 04/06/2019 |
+| Data de Término    | 19/05/2019 |
+| Total de Pontos    | não definido  |
+| Duração            | 15 dias    |
+
+## Papéis
+
+Todos os integrantes irão ter o papel de desenvolvedor e três desses integrantes também terão o papel de avaliar os código que possívelmente irão para a branch master.
+
+| Papel                     | Nome              | Github      |
+| ------------------------- | ----------------- | ----------- |
+| Desenvolvedor e avaliador | José Chaves Neto  | @netochaves |
+| Desenvolvedor e avaliador | João Pedro Chaves | @sosolidkk  |
+| Desenvolvedor e avaliador | Max Lima          | @Mex978     |
+| Desenvolvedor             | Evandro Montes    | @mrvan04    |
+
+## Histórias planejadas
+
+| Iteração | Caso de Uso                                                    | Pontos | Responsável    | Finalizada                 |
+| -------- | -------------------------------------------------------------- | ------ | -------------- | -------------------------- |
+| 4ª       | não definido                                    | não definido      | não definido     | <ul><li>[X] Sim </li></ul> |
+| 4ª       | não definido | não definido      | não definido    | <ul><li>[X] Sim </li></ul> |
+| 4ª       | não definido                                             | não definido      | não definido    | <ul><li>[X] Sim </li></ul> |
+| 4ª       | não definido                      |não definido     | não definido | <ul><li>[ ] Sim </li></ul> |
+| 4ª       | não definido                               | não definido    | não definido   | <ul><li>[X] Sim </li></ul> |
+| 4ª       | não definido                 | não definido      | não definido    | <ul><li>[X] Sim </li></ul> |
+| 4ª       | não definido                                           |não definido     | não definido   | <ul><li>[X] Sim </li></ul> |
+| 4ª       | não definido                                            | não definido      | não definido    | <ul><li>[X] Sim </li></ul> |
+| 4ª       | não definido                            | 4      | não definido    | <ul><li>[X] Sim </li></ul> |
+| 4ª       | não definido                                  | não definido     | não definido    | <ul><li>[X] Sim </li></ul> |
+| 4ª       | não definido      |não definido    | não definido   | <ul><li>[X] Sim </li></ul> |
+| 4ª       | não definido                      | não definido      | não definido | <ul><li>[X] Sim </li></ul> |
+| 4ª       | não definido                           | não definido     | não definido    | <ul><li>[X] Sim </li></ul> |
+| 4ª       | não definido                           | não definido     | não definido    | <ul><li>[X] Sim </li></ul> |
