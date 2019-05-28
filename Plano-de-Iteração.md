@@ -15,6 +15,7 @@
 | 27/05/2019 | 0.11   | Adição de atividades e correção de erros de digitação            | João Pedro Chaves de Lima    |
 | 28/05/2019 | 0.12   | Fechamento parcial da iteração III                               | João Pedro Chaves de Lima    |
 | 28/05/2019 | 0.13   | Correção de erro de digitação                                    | João Pedro Chaves de Lima    |
+| 28/05/2019 | 0.14   | Definição do Sprint Review e Sprint Retrospective da 3ª Iteração           | Evandro Monte Barros Junior   |
 
 # 1ª Iteração
 
