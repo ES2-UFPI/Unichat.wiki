@@ -13,6 +13,8 @@
 | 14/05/2019 | 0.9    | Adição de uma atividade                                          | João Pedro Chaves de Lima    |
 | 21/05/2019 | 0.10   | Adição de atividades                                             | João Pedro Chaves de Lima    |
 | 27/05/2019 | 0.11   | Adição de atividades e correção de erros de digitação            | João Pedro Chaves de Lima    |
+| 28/05/2019 | 0.12   | Fechamento parcial da iteração III            | João Pedro Chaves de Lima    |
+
 
 # 1ª Iteração
 
@@ -202,7 +204,7 @@ Todos os integrantes irão ter o papel de desenvolvedor e três desses integrant
 | -------- | -------------------------------------------------------------- | ------ | -------------- | -------------------------- |
 | 3ª       | Criar tela de configurações                                    | 3      | João Pedro     | <ul><li>[X] Sim </li></ul> |
 | 3ª       | Traduzir a mensagem de acordo com o idioma setado pelo usuário | 3      | Max Nícolas    | <ul><li>[X] Sim </li></ul> |
-| 3ª       | Push Notification                                              | 3      | Neto Chaves    | <ul><li>[ ] Sim </li></ul> |
+| 3ª       | Push Notification                                              | 3      | Neto Chaves    | <ul><li>[X] Sim </li></ul> |
 | 3ª       | Botão para sair na tela de configurações                       | 1      | Evandro Júnior | <ul><li>[ ] Sim </li></ul> |
 | 3ª       | Visto por último de um usuário                                 | 5      | Max Nícolas    | <ul><li>[X] Sim </li></ul> |
 | 3ª       | Número de mensagens não lidas em uma conversa                  | 4      | Max Nícolas    | <ul><li>[X] Sim </li></ul> |
@@ -211,6 +213,6 @@ Todos os integrantes irão ter o papel de desenvolvedor e três desses integrant
 | 3ª       | Tela de edição de dados do usuário                             | 4      | Max Nícolas    | <ul><li>[X] Sim </li></ul> |
 | 3ª       | Última mensagem da conversa                                    | 4      | Max Nícolas    | <ul><li>[X] Sim </li></ul> |
 | 3ª       | Receber mensagem quando não possuir o contato do usuário       | 3      | José Chaves    | <ul><li>[X] Sim </li></ul> |
-| 3ª       | Exibir perfil do usuário em uma conversa                       | 2      | Evandro Júnior | <ul><li>[ ] Sim </li></ul> |
-| 3ª       | Criar tela de seleção de idiomas                               | 3      | João Pedro     | <ul><li>[ ] Sim </li></ul> |
+| 3ª       | Exibir perfil do usuário em uma conversa                       | 2      | Evandro Júnior | <ul><li>[X] Sim </li></ul> |
+| 3ª       | Criar tela de seleção de idiomas                               | 3      | João Pedro     | <ul><li>[X] Sim </li></ul> |
 | 3ª       | Remoção da biblioteca de máscara                               | 2      | Max Nícolas    | <ul><li>[X] Sim </li></ul> |
