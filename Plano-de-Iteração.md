@@ -245,17 +245,17 @@ Todos os integrantes irão ter o papel de desenvolvedor e três desses integrant
 
 | Iteração | Caso de Uso                                                    | Pontos | Responsável    | Finalizada                 |
 | -------- | -------------------------------------------------------------- | ------ | -------------- | -------------------------- |
-| 4ª       | não definido                                    | não definido      | não definido     | <ul><li>[] Sim </li></ul> |
-| 4ª       | não definido | não definido      | não definido    | <ul><li>[] Sim </li></ul> |
+| 4ª       | não definido                                    | não definido      | não definido     | <ul><li>[ ] Sim </li></ul> |
+| 4ª       | não definido | não definido      | não definido    | <ul><li>[ ] Sim </li></ul> |
 | 4ª       | não definido                                             | não definido      | não definido    | <ul><li>[] Sim </li></ul> |
 | 4ª       | não definido                      |não definido     | não definido | <ul><li>[ ] Sim </li></ul> |
-| 4ª       | não definido                               | não definido    | não definido   | <ul><li>[] Sim </li></ul> |
-| 4ª       | não definido                 | não definido      | não definido    | <ul><li>[] Sim </li></ul> |
-| 4ª       | não definido                                           |não definido     | não definido   | <ul><li>[] Sim </li></ul> |
-| 4ª       | não definido                                            | não definido      | não definido    | <ul><li>[] Sim </li></ul> |
-| 4ª       | não definido                            |não definido     | não definido    | <ul><li>[] Sim </li></ul> |
-| 4ª       | não definido                                  | não definido     | não definido    | <ul><li>[] Sim </li></ul> |
-| 4ª       | não definido      |não definido    | não definido   | <ul><li>[X] Sim </li></ul> |
-| 4ª       | não definido                      | não definido      | não definido | <ul><li>[] Sim </li></ul> |
-| 4ª       | não definido                           | não definido     | não definido    | <ul><li>[] Sim </li></ul> |
-| 4ª       | não definido                           | não definido     | não definido    | <ul><li>[] Sim </li></ul> |
+| 4ª       | não definido                               | não definido    | não definido   | <ul><li>[ ] Sim </li></ul> |
+| 4ª       | não definido                 | não definido      | não definido    | <ul><li>[ ] Sim </li></ul> |
+| 4ª       | não definido                                           |não definido     | não definido   | <ul><li>[ ] Sim </li></ul> |
+| 4ª       | não definido                                            | não definido      | não definido    | <ul><li>[ ] Sim </li></ul> |
+| 4ª       | não definido                            |não definido     | não definido    | <ul><li>[ ] Sim </li></ul> |
+| 4ª       | não definido                                  | não definido     | não definido    | <ul><li>[ ] Sim </li></ul> |
+| 4ª       | não definido      |não definido    | não definido   | <ul><li>[ ] Sim </li></ul> |
+| 4ª       | não definido                      | não definido      | não definido | <ul><li>[ ] Sim </li></ul> |
+| 4ª       | não definido                           | não definido     | não definido    | <ul><li>[ ] Sim </li></ul> |
+| 4ª       | não definido                           | não definido     | não definido    | <ul><li>[ ] Sim </li></ul> |
