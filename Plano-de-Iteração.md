@@ -247,7 +247,7 @@ Todos os integrantes irão ter o papel de desenvolvedor e três desses integrant
 | -------- | -------------------------------------------------------------- | ------ | -------------- | -------------------------- |
 | 4ª       | não definido                                    | não definido      | não definido     | <ul><li>[ ] Sim </li></ul> |
 | 4ª       | não definido | não definido      | não definido    | <ul><li>[ ] Sim </li></ul> |
-| 4ª       | não definido                                             | não definido      | não definido    | <ul><li>[] Sim </li></ul> |
+| 4ª       | não definido                                             | não definido      | não definido    | <ul><li>[ ] Sim </li></ul> |
 | 4ª       | não definido                      |não definido     | não definido | <ul><li>[ ] Sim </li></ul> |
 | 4ª       | não definido                               | não definido    | não definido   | <ul><li>[ ] Sim </li></ul> |
 | 4ª       | não definido                 | não definido      | não definido    | <ul><li>[ ] Sim </li></ul> |
