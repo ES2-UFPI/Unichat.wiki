@@ -14,6 +14,7 @@
 | 21/05/2019 | 0.10   | Adição de atividades                                             | João Pedro Chaves de Lima    |
 | 27/05/2019 | 0.11   | Adição de atividades e correção de erros de digitação            | João Pedro Chaves de Lima    |
 | 28/05/2019 | 0.12   | Fechamento parcial da iteração III            | João Pedro Chaves de Lima    |
+| 28/05/2019 | 0.13   | Correção de erro de digitação            | João Pedro Chaves de Lima    |
 
 
 # 1ª Iteração
@@ -209,7 +210,7 @@ Todos os integrantes irão ter o papel de desenvolvedor e três desses integrant
 | 3ª       | Visto por último de um usuário                                 | 5      | Max Nícolas    | <ul><li>[X] Sim </li></ul> |
 | 3ª       | Número de mensagens não lidas em uma conversa                  | 4      | Max Nícolas    | <ul><li>[X] Sim </li></ul> |
 | 3ª       | Pesquisar contatos                                             | 3      | Neto Chaves    | <ul><li>[X] Sim </li></ul> |
-| 3ª       | Pesquisar convesas                                             | 3      | Neto Chaves    | <ul><li>[X] Sim </li></ul> |
+| 3ª       | Pesquisar conversas                                             | 3      | Neto Chaves    | <ul><li>[X] Sim </li></ul> |
 | 3ª       | Tela de edição de dados do usuário                             | 4      | Max Nícolas    | <ul><li>[X] Sim </li></ul> |
 | 3ª       | Última mensagem da conversa                                    | 4      | Max Nícolas    | <ul><li>[X] Sim </li></ul> |
 | 3ª       | Receber mensagem quando não possuir o contato do usuário       | 3      | José Chaves    | <ul><li>[X] Sim </li></ul> |
