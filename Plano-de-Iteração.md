@@ -228,7 +228,7 @@ Todos os integrantes irão ter o papel de desenvolvedor e três desses integrant
 - Setar um idioma nativo para um usuário
 - Traduzir a mensagem de acordo com o idioma setado pelo usuário
 - Visto por último de um usuário
-- Push notification - enable/disable (Tela de configuração)
+- Push notification
 - Botão de deslogar (Apenas para teste)
 - Número mensagens não lida em uma conversa
 - Barra de pesquisar conversas e contatos
@@ -277,19 +277,16 @@ Todos os integrantes irão ter o papel de desenvolvedor e três desses integrant
 
 ## Histórias planejadas
 
-| Iteração | Caso de Uso          | Pontos       | Responsável  | Finalizada                 |
-| -------- | -------------------- | ------------ | ------------ | -------------------------- |
-| 4ª       | Criar tela de grupos | não definido | não definido | <ul><li>[ ] Sim </li></ul> |
-| 4ª       | não definido         | não definido | não definido | <ul><li>[ ] Sim </li></ul> |
-| 4ª       | não definido         | não definido | não definido | <ul><li>[ ] Sim </li></ul> |
-| 4ª       | não definido         | não definido | não definido | <ul><li>[ ] Sim </li></ul> |
-| 4ª       | não definido         | não definido | não definido | <ul><li>[ ] Sim </li></ul> |
-| 4ª       | não definido         | não definido | não definido | <ul><li>[ ] Sim </li></ul> |
-| 4ª       | não definido         | não definido | não definido | <ul><li>[ ] Sim </li></ul> |
-| 4ª       | não definido         | não definido | não definido | <ul><li>[ ] Sim </li></ul> |
-| 4ª       | não definido         | não definido | não definido | <ul><li>[ ] Sim </li></ul> |
-| 4ª       | não definido         | não definido | não definido | <ul><li>[ ] Sim </li></ul> |
-| 4ª       | não definido         | não definido | não definido | <ul><li>[ ] Sim </li></ul> |
-| 4ª       | não definido         | não definido | não definido | <ul><li>[ ] Sim </li></ul> |
-| 4ª       | não definido         | não definido | não definido | <ul><li>[ ] Sim </li></ul> |
-| 4ª       | não definido         | não definido | não definido | <ul><li>[ ] Sim </li></ul> |
+| Iteração | Caso de Uso                                                                                   | Pontos       | Responsável  | Finalizada                 |
+| -------- | --------------------------------------------------------------------------------------------- | ------------ | ------------ | -------------------------- |
+| 4ª       | Criar tela de grupos                                                                          | não definido | não definido | <ul><li>[ ] Sim </li></ul> |
+| 4ª       | Botão de Excluir Conta                                                                        | não definido | não definido | <ul><li>[ ] Sim </li></ul> |
+| 4ª       | Criar navegação entre tela de conversas e grupos                                              | não definido | não definido | <ul><li>[ ] Sim </li></ul> |
+| 4ª       | Função para criar o grupo                                                                     | não definido | não definido | <ul><li>[ ] Sim </li></ul> |
+| 4ª       | Função para sair do grupo                                                                     | não definido | não definido | <ul><li>[ ] Sim </li></ul> |
+| 4ª       | Função para adicionar pariticipantes no grupo                                                 | não definido | não definido | <ul><li>[ ] Sim </li></ul> |
+| 4ª       | Função para remover participantes do grupo                                                    | não definido | não definido | <ul><li>[ ] Sim </li></ul> |
+| 4ª       | Função para alterar dados de um grupo                                                         | não definido | não definido | <ul><li>[ ] Sim </li></ul> |
+| 4ª       | Estruturação do grupo no firebase                                                             | não definido | não definido | <ul><li>[ ] Sim </li></ul> |
+| 4ª       | Traduzir a mensagem dinamicamente entre os integrantes do grupo                               | não definido | não definido | <ul><li>[ ] Sim </li></ul> |
+| 4ª       | Componente mensagem personalizado para mostrar o nome da pessoa que envia a mensagem no grupo | não definido | não definido | <ul><li>[ ] Sim </li></ul> |
