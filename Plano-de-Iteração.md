@@ -19,6 +19,7 @@
 | 28/05/2019 | 0.15   | Mudança na Sprint Review                                         | Evandro Monte Barros Junior  |
 | 28/05/2019 | 0.16   | Adicionado casos de uso da 4º iteração                           | Evandro Monte Barros Junior  |
 | 28/05/2019 | 0.17   | Correção do histórico de revisões                                | Evandro Monte Barros Junior  |
+| 28/05/2019 | 0.18   | Definição da 4º iteração                                         | Evandro Monte Barros Junior  |
 
 # 1ª Iteração
 
@@ -280,16 +281,33 @@ Todos os integrantes irão ter o papel de desenvolvedor e três desses integrant
 
 ## Histórias planejadas
 
-| Iteração | Caso de Uso                                                                                   | Pontos       | Responsável  | Finalizada                 |
-| -------- | --------------------------------------------------------------------------------------------- | ------------ | ------------ | -------------------------- |
-| 4ª       | Criar tela de grupos                                                                          | não definido | não definido | <ul><li>[ ] Sim </li></ul> |
-| 4ª       | Botão de Excluir Conta                                                                        | não definido | não definido | <ul><li>[ ] Sim </li></ul> |
-| 4ª       | Criar navegação entre tela de conversas e grupos                                              | não definido | não definido | <ul><li>[ ] Sim </li></ul> |
-| 4ª       | Função para criar o grupo                                                                     | não definido | não definido | <ul><li>[ ] Sim </li></ul> |
-| 4ª       | Função para sair do grupo                                                                     | não definido | não definido | <ul><li>[ ] Sim </li></ul> |
-| 4ª       | Função para adicionar pariticipantes no grupo                                                 | não definido | não definido | <ul><li>[ ] Sim </li></ul> |
-| 4ª       | Função para remover participantes do grupo                                                    | não definido | não definido | <ul><li>[ ] Sim </li></ul> |
-| 4ª       | Função para alterar dados de um grupo                                                         | não definido | não definido | <ul><li>[ ] Sim </li></ul> |
-| 4ª       | Estruturação do grupo no firebase                                                             | não definido | não definido | <ul><li>[ ] Sim </li></ul> |
-| 4ª       | Traduzir a mensagem dinamicamente entre os integrantes do grupo                               | não definido | não definido | <ul><li>[ ] Sim </li></ul> |
-| 4ª       | Componente mensagem personalizado para mostrar o nome da pessoa que envia a mensagem no grupo | não definido | não definido | <ul><li>[ ] Sim </li></ul> |
+| Iteração | Caso de Uso                                                                                   | Pontos       | Responsável       | Finalizada                 |
+| -------- | --------------------------------------------------------------------------------------------- | ------------ | ----------------- | -------------------------- |
+| 4ª       | Função para criar o grupo                                                                     | 3            | José Chaves Neto  | <ul><li>[ ] Sim </li></ul> |
+| 4ª       | Traduzir a mensagem dinamicamente entre os integrantes do grupo                               | 5            | José Chaves Neto  | <ul><li>[ ] Sim </li></ul> |
+| 4ª       | Função para sair do grupo                                                                     | 1            | José Chaves Neto  | <ul><li>[ ] Sim </li></ul> |
+| 4ª       | Função para adicionar pariticipantes no grupo                                                 | 2            | José Chaves Neto  | <ul><li>[ ] Sim </li></ul> |
+| 4ª       | Função para remover participantes do grupo                                                    | 1            | José Chaves Neto  | <ul><li>[ ] Sim </li></ul> |
+| 4ª       | Função para alterar dados de um grupo                                                         | 2            | José Chaves Neto  | <ul><li>[ ] Sim </li></ul> |
+| 4ª       | Estruturação do grupo no firebase                                                             | 5            | José Chaves Neto  | <ul><li>[ ] Sim </li></ul> |
+| 4ª       | Botão de Excluir Conta                                                                        | 1            | Evandro Junior    | <ul><li>[ ] Sim </li></ul> |
+| 4ª       | Notificação enable/disable                                                                    | 2            | José Chaves Neto  | <ul><li>[ ] Sim </li></ul> |
+| 4ª       | Tela de enviar Feedback + Enviar Feedback                                                     | 3            | Max Nícolas       | <ul><li>[ ] Sim </li></ul> |
+| 4ª       | Tela de políticas de privacidade                                                              | 1            | João Pedro Chaves | <ul><li>[ ] Sim </li></ul> |
+| 4ª       | Compartilhar conteúdo no Unichat                                                              | 1            | João Pedro Chaves | <ul><li>[ ] Sim </li></ul> |
+| 4ª       | Tela de informações sobre o aplicativo                                                        | 1            | João Pedro Chaves | <ul><li>[ ] Sim </li></ul> |
+| 4ª       | Componente mensagem personalizado para mostrar o nome da pessoa que envia a mensagem no grupo | 2            | Max Nícolas       | <ul><li>[ ] Sim </li></ul> |
+| 4ª       | Criar tela de grupos                                                                          | 4            | João Pedro        | <ul><li>[ ] Sim </li></ul> |
+| 4ª       | Criar navegação entre tela de conversas e grupos                                              | 5            | Max Nícolas       | <ul><li>[ ] Sim </li></ul> |
+| 4ª       | Push Notification - Passagem da tela de conversas para chat                                   | não definido | não definido      | <ul><li>[ ] Sim </li></ul> |
+| 4ª       | Push Notification - Corrigir Warning gerada                                                   | não definido | não definido      | <ul><li>[ ] Sim </li></ul> |
+| 4ª       | Idioma Original - Retornar ao idioma principal                                                | não definido | não definido      | <ul><li>[ ] Sim </li></ul> |
+| 4ª       | Idioma Original - Persistência do idioma que se encontrava na tela de chat                    | não definido | não definido      | <ul><li>[ ] Sim </li></ul> |
+| 4ª       | Contatos - Ao editar foto atualizar na tela de contatos e perfil                              | não definido | não definido      | <ul><li>[ ] Sim </li></ul> |
+| 4ª       | Implementação de Cache - Nome de usuário, foto de perfil, email e mensagens recentes          | não definido | não definido      | <ul><li>[ ] Sim </li></ul> |
+| 4ª       | Listas - Contatos e Conversas alterar para pure component                                     | não definido | não definido      | <ul><li>[ ] Sim </li></ul> |
+| 4ª       | Imagens - limitar tamanho                                                                     | não definido | não definido      | <ul><li>[ ] Sim </li></ul> |
+| 4ª       | Área de cliques - Permitir margem de distância do ícone clicado                               | não definido | não definido      | <ul><li>[ ] Sim </li></ul> |
+| 4ª       | Orientação de tela - Manter em modo retrato                                                   | não definido | não definido      | <ul><li>[ ] Sim </li></ul> |
+| 4ª       | Touchables - Testar a biblioteca react-native-platform-touchable                              | não definido | não definido      | <ul><li>[ ] Sim </li></ul> |
+| 4ª       | Fontes Responsíveis - Manter padronização em todos os dispositivos                            | não definido | não definido      | <ul><li>[ ] Sim </li></ul> |
