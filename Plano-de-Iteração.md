@@ -15,7 +15,7 @@
 | 27/05/2019 | 0.11   | Adição de atividades e correção de erros de digitação            | João Pedro Chaves de Lima    |
 | 28/05/2019 | 0.12   | Fechamento parcial da iteração III                               | João Pedro Chaves de Lima    |
 | 28/05/2019 | 0.13   | Correção de erro de digitação                                    | João Pedro Chaves de Lima    |
-| 28/05/2019 | 0.14   | Definição do Sprint Review e Sprint Retrospective da 3ª Iteração           | Evandro Monte Barros Junior   |
+| 28/05/2019 | 0.14   | Definição do Sprint Review e Sprint Retrospective da 3ª Iteração | Evandro Monte Barros Junior  |
 
 # 1ª Iteração
 
@@ -237,7 +237,7 @@ Todos os integrantes irão ter o papel de desenvolvedor e três desses integrant
 
 ### Implementado
 
-- Todas as tarefas definidas para essa iteração foram implementadas com sucesso. Com exceção das features: botão de deslogar e Push notification - enable/disable que não ficaram completas
+- Todas as tarefas definidas para essa iteração foram implementadas com sucesso. Com exceção da feature: botão de deslogar
 
 ### Sprint Retrospective
 
@@ -277,19 +277,19 @@ Todos os integrantes irão ter o papel de desenvolvedor e três desses integrant
 
 ## Histórias planejadas
 
-| Iteração | Caso de Uso  | Pontos       | Responsável  | Finalizada                 |
-| -------- | ------------ | ------------ | ------------ | -------------------------- |
-| 4ª       | não definido | não definido | não definido | <ul><li>[ ] Sim </li></ul> |
-| 4ª       | não definido | não definido | não definido | <ul><li>[ ] Sim </li></ul> |
-| 4ª       | não definido | não definido | não definido | <ul><li>[ ] Sim </li></ul> |
-| 4ª       | não definido | não definido | não definido | <ul><li>[ ] Sim </li></ul> |
-| 4ª       | não definido | não definido | não definido | <ul><li>[ ] Sim </li></ul> |
-| 4ª       | não definido | não definido | não definido | <ul><li>[ ] Sim </li></ul> |
-| 4ª       | não definido | não definido | não definido | <ul><li>[ ] Sim </li></ul> |
-| 4ª       | não definido | não definido | não definido | <ul><li>[ ] Sim </li></ul> |
-| 4ª       | não definido | não definido | não definido | <ul><li>[ ] Sim </li></ul> |
-| 4ª       | não definido | não definido | não definido | <ul><li>[ ] Sim </li></ul> |
-| 4ª       | não definido | não definido | não definido | <ul><li>[ ] Sim </li></ul> |
-| 4ª       | não definido | não definido | não definido | <ul><li>[ ] Sim </li></ul> |
-| 4ª       | não definido | não definido | não definido | <ul><li>[ ] Sim </li></ul> |
-| 4ª       | não definido | não definido | não definido | <ul><li>[ ] Sim </li></ul> |
+| Iteração | Caso de Uso          | Pontos       | Responsável  | Finalizada                 |
+| -------- | -------------------- | ------------ | ------------ | -------------------------- |
+| 4ª       | Criar tela de grupos | não definido | não definido | <ul><li>[ ] Sim </li></ul> |
+| 4ª       | não definido         | não definido | não definido | <ul><li>[ ] Sim </li></ul> |
+| 4ª       | não definido         | não definido | não definido | <ul><li>[ ] Sim </li></ul> |
+| 4ª       | não definido         | não definido | não definido | <ul><li>[ ] Sim </li></ul> |
+| 4ª       | não definido         | não definido | não definido | <ul><li>[ ] Sim </li></ul> |
+| 4ª       | não definido         | não definido | não definido | <ul><li>[ ] Sim </li></ul> |
+| 4ª       | não definido         | não definido | não definido | <ul><li>[ ] Sim </li></ul> |
+| 4ª       | não definido         | não definido | não definido | <ul><li>[ ] Sim </li></ul> |
+| 4ª       | não definido         | não definido | não definido | <ul><li>[ ] Sim </li></ul> |
+| 4ª       | não definido         | não definido | não definido | <ul><li>[ ] Sim </li></ul> |
+| 4ª       | não definido         | não definido | não definido | <ul><li>[ ] Sim </li></ul> |
+| 4ª       | não definido         | não definido | não definido | <ul><li>[ ] Sim </li></ul> |
+| 4ª       | não definido         | não definido | não definido | <ul><li>[ ] Sim </li></ul> |
+| 4ª       | não definido         | não definido | não definido | <ul><li>[ ] Sim </li></ul> |
