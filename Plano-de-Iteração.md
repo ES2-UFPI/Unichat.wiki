@@ -21,6 +21,7 @@
 | 28/05/2019 | 0.17   | Correção do histórico de revisões                                | Evandro Monte Barros Junior  |
 | 28/05/2019 | 0.18   | Definição da 4º iteração                                         | Evandro Monte Barros Junior  |
 | 28/05/2019 | 0.19   | Feito soma dos story points                                      | Evandro Monte Barros Junior  |
+| 28/05/2019 | 0.20   | Corrigido data final da iteração                                 | Evandro Monte Barros Junior  |
 
 # 1ª Iteração
 
@@ -265,7 +266,7 @@ Todos os integrantes irão ter o papel de desenvolvedor e três desses integrant
 | ------------------ | ---------- |
 | Número da iteração | 4          |
 | Data de Início     | 04/06/2019 |
-| Data de Término    | 18/05/2019 |
+| Data de Término    | 18/06/2019 |
 | Total de Pontos    | 39         |
 | Duração            | 14 dias    |
 
