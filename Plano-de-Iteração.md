@@ -237,7 +237,7 @@ Todos os integrantes irão ter o papel de desenvolvedor e três desses integrant
 
 ### Implementado
 
-- Todas as tarefas definidas para essa iteração foram implementadas com sucesso. Com exceção da feature: botão de deslogar
+- Todas as tarefas definidas para essa iteração foram implementadas com sucesso. Com exceção da feature: botão de excluir conta
 
 ### Sprint Retrospective
 
