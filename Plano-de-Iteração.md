@@ -313,3 +313,5 @@ Todos os integrantes irão ter o papel de desenvolvedor e três desses integrant
 | 4ª       | Orientação de tela - Manter em modo retrato                                                   | não definido | não definido      | <ul><li>[ ] Sim </li></ul> |
 | 4ª       | Touchables - Testar a biblioteca react-native-platform-touchable                              | não definido | não definido      | <ul><li>[ ] Sim </li></ul> |
 | 4ª       | Fontes Responsíveis - Manter padronização em todos os dispositivos                            | não definido | não definido      | <ul><li>[ ] Sim </li></ul> |
+| 4ª       |Substituir o Header do Navigation no Preview Image                            | não definido | não definido      | <ul><li>[ ] Sim </li></ul> |
+| 4ª       |Criação do ícone e Splash Screen             | não definido | não definido      | <ul><li>[ ] Sim </li></ul> |
