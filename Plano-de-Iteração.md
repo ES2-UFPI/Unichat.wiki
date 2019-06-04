@@ -24,6 +24,7 @@
 | 28/05/2019 | 0.20   | Corrigido data final da iteração                                 | Evandro Monte Barros Junior  |
 | 04/06/2019 | 0.21   | Adicionada novas histórias                                 | Evandro Monte Barros Junior  |
 | 04/06/2019 | 0.22   | Corrigido erro de ortografia                                 | Evandro Monte Barros Junior  |
+| 04/06/2019 | 0.23   | Duas histórias retiradas pois devido as implementações anteriores elas se tornaram improdutivas                                 | Evandro Monte Barros Junior  |
 
 # 1ª Iteração
 
@@ -301,8 +302,6 @@ Todos os integrantes irão ter o papel de desenvolvedor e três desses integrant
 | 4ª       | Compartilhar conteúdo no Unichat                                                              | 1            | João Pedro Chaves | <ul><li>[ ] Sim </li></ul> |
 | 4ª       | Tela de informações sobre o aplicativo                                                        | 1            | João Pedro Chaves | <ul><li>[ ] Sim </li></ul> |
 | 4ª       | Componente mensagem personalizado para mostrar o nome da pessoa que envia a mensagem no grupo | 2            | Max Nícolas       | <ul><li>[ ] Sim </li></ul> |
-| 4ª       | Criar tela de grupos                                                                          | 4            | João Pedro        | <ul><li>[ ] Sim </li></ul> |
-| 4ª       | Criar navegação entre tela de conversas e grupos                                              | 5            | Max Nícolas       | <ul><li>[ ] Sim </li></ul> |
 | 4ª       | Push Notification - Passagem da tela de conversas para chat                                   | não definido | não definido      | <ul><li>[ ] Sim </li></ul> |
 | 4ª       | Push Notification - Corrigir Warning gerada                                                   | não definido | não definido      | <ul><li>[ ] Sim </li></ul> |
 | 4ª       | Idioma Original - Retornar ao idioma principal                                                | não definido | não definido      | <ul><li>[ ] Sim </li></ul> |
