@@ -22,6 +22,8 @@
 | 28/05/2019 | 0.18   | Definição da 4º iteração                                         | Evandro Monte Barros Junior  |
 | 28/05/2019 | 0.19   | Feito soma dos story points                                      | Evandro Monte Barros Junior  |
 | 28/05/2019 | 0.20   | Corrigido data final da iteração                                 | Evandro Monte Barros Junior  |
+| 04/06/2019 | 0.21   | Adicionada novas histórias                                 | Evandro Monte Barros Junior  |
+| 04/06/2019 | 0.22   | Corrigido erro de ortografia                                 | Evandro Monte Barros Junior  |
 
 # 1ª Iteração
 
@@ -309,7 +311,7 @@ Todos os integrantes irão ter o papel de desenvolvedor e três desses integrant
 | 4ª       | Implementação de Cache - Nome de usuário, foto de perfil, email e mensagens recentes          | não definido | não definido      | <ul><li>[ ] Sim </li></ul> |
 | 4ª       | Listas - Contatos e Conversas alterar para pure component                                     | não definido | não definido      | <ul><li>[ ] Sim </li></ul> |
 | 4ª       | Imagens - limitar tamanho                                                                     | não definido | não definido      | <ul><li>[ ] Sim </li></ul> |
-| 4ª       | Área de cliques - Permitir margem de distância do ícone clicado                               | não definido | não definido      | <ul><li>[ ] Sim </li></ul> |
+| 4ª       | Área dos cliques - Permitir margem de distância do ícone clicado                               | não definido | não definido      | <ul><li>[ ] Sim </li></ul> |
 | 4ª       | Orientação de tela - Manter em modo retrato                                                   | não definido | não definido      | <ul><li>[ ] Sim </li></ul> |
 | 4ª       | Touchables - Testar a biblioteca react-native-platform-touchable                              | não definido | não definido      | <ul><li>[ ] Sim </li></ul> |
 | 4ª       | Fontes Responsíveis - Manter padronização em todos os dispositivos                            | não definido | não definido      | <ul><li>[ ] Sim </li></ul> |
