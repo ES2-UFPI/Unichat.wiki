@@ -303,26 +303,26 @@ Todos os integrantes irão ter o papel de desenvolvedor e três desses integrant
 | 4ª       | Compartilhar conteúdo no Unichat                                                              | 1            | João Pedro Chaves         | <ul><li>[X] Sim </li></ul> |
 | 4ª       | Tela de informações sobre o aplicativo                                                        | 1            | João Pedro Chaves         | <ul><li>[X] Sim </li></ul> |
 | 4ª       | Componente mensagem personalizado para mostrar o nome da pessoa que envia a mensagem no grupo | 2            | Max Nícolas               | <ul><li>[X] Sim </li></ul> |
-| 4ª       | Push Notification - Passagem da tela de conversas para chat                                   | não definido | José Chaves Neto          | <ul><li>[X] Sim </li></ul> |
-| 4ª       | Push Notification - Corrigir Warning gerada                                                   | não definido | José Chaves Neto          | <ul><li>[X] Sim </li></ul> |
-| 4ª       | Idioma Original - Retornar ao idioma principal                                                | não definido | Max Nícolas               | <ul><li>[X] Sim </li></ul> |
-| 4ª       | Idioma Original - Persistência do idioma que se encontrava na tela de chat                    | não definido | Max Nícolas               | <ul><li>[X] Sim </li></ul> |
-| 4ª       | Contatos - Ao editar foto atualizar na tela de contatos e perfil                              | não definido | não definido              | <ul><li>[ ] Sim </li></ul> |
-| 4ª       | Implementação de Cache - Nome de usuário, foto de perfil, email e mensagens recentes          | não definido | não definido              | <ul><li>[ ] Sim </li></ul> |
-| 4ª       | Listas - Contatos e Conversas alterar para pure component                                     | não definido | Max Nícolas               | <ul><li>[X] Sim </li></ul> |
-| 4ª       | Imagens - limitar tamanho                                                                     | não definido | Max Nícolas               | <ul><li>[X] Sim </li></ul> |
-| 4ª       | Área dos cliques - Permitir margem de distância do ícone clicado                              | não definido | Max Nícolas               | <ul><li>[X] Sim </li></ul> |
-| 4ª       | Orientação de tela - Manter em modo retrato                                                   | não definido | José Chaves Neto          | <ul><li>[X] Sim </li></ul> |
-| 4ª       | Touchables - Testar a biblioteca react-native-platform-touchable                              | não definido | Max Nícolas               | <ul><li>[X] Sim </li></ul> |
-| 4ª       | Fontes Responsíveis - Manter padronização em todos os dispositivos                            | não definido | João Pedro Chaves         | <ul><li>[X] Sim </li></ul> |
-| 4ª       | Substituir o Header do Navigation no Preview Image                                            | não definido | não definido              | <ul><li>[X] Sim </li></ul> |
-| 4ª       | Criação do ícone e Splash Screen                                                              | não definido | José Chaves               | <ul><li>[X] Sim </li></ul> |
-| 4ª       | Refatorar tela de verificação                                                                 | não definido | Max Nícolas               | <ul><li>[X] Sim </li></ul> |
-| 4ª       | Adicionar logo do app na tela de Auth                                                         | não definido | Evandro Monte             | <ul><li>[X] Sim </li></ul> |
-| 4ª       | Implementar menu na tela de chat                                                              | não definido | João Pedro Chaves         | <ul><li>[X] Sim </li></ul> |
-| 4ª       | Mudar as cores de TODOS os icones para #007AFF                                                | não definido | Evandro Monte             | <ul><li>[X] Sim </li></ul> |
-| 4ª       | Cache mensagem                                                                                | não definido | Max Nícolas               | <ul><li>[X] Sim </li></ul> |
-| 4ª       | Header transparente tela de previewImage                                                      | não definido | João Pedro Chaves de Lima | <ul><li>[X] Sim </li></ul> |
+| 4ª       | Push Notification - Passagem da tela de conversas para chat                                   | 5 | José Chaves Neto          | <ul><li>[X] Sim </li></ul> |
+| 4ª       | Push Notification - Corrigir Warning gerada                                                   | 4 | José Chaves Neto          | <ul><li>[X] Sim </li></ul> |
+| 4ª       | Idioma Original - Retornar ao idioma principal                                                | 0 | Max Nícolas               | <ul><li>[X] Sim </li></ul> |
+| 4ª       | Idioma Original - Persistência do idioma que se encontrava na tela de chat                    | 0 | Max Nícolas               | <ul><li>[X] Sim </li></ul> |
+| 4ª       | Contatos - Ao editar foto atualizar na tela de contatos e perfil                              | 0 | não definido              | <ul><li>[ ] Sim </li></ul> |
+| 4ª       | Implementação de Cache - Nome de usuário, foto de perfil, email e mensagens recentes          | 0 | não definido              | <ul><li>[ ] Sim </li></ul> |
+| 4ª       | Listas - Contatos e Conversas alterar para pure component                                     | 0 | Max Nícolas               | <ul><li>[X] Sim </li></ul> |
+| 4ª       | Imagens - limitar tamanho                                                                     | 0 | Max Nícolas               | <ul><li>[X] Sim </li></ul> |
+| 4ª       | Área dos cliques - Permitir margem de distância do ícone clicado                              | 0 | Max Nícolas               | <ul><li>[X] Sim </li></ul> |
+| 4ª       | Orientação de tela - Manter em modo retrato                                                   | 0 | José Chaves Neto          | <ul><li>[X] Sim </li></ul> |
+| 4ª       | Touchables - Testar a biblioteca react-native-platform-touchable                              | 0 | Max Nícolas               | <ul><li>[X] Sim </li></ul> |
+| 4ª       | Fontes Responsíveis - Manter padronização em todos os dispositivos                            | 0 | João Pedro Chaves         | <ul><li>[X] Sim </li></ul> |
+| 4ª       | Substituir o Header do Navigation no Preview Image                                            | 0 | não definido              | <ul><li>[X] Sim </li></ul> |
+| 4ª       | Criação do ícone e Splash Screen                                                              | 0 | José Chaves               | <ul><li>[X] Sim </li></ul> |
+| 4ª       | Refatorar tela de verificação                                                                 | 0 | Max Nícolas               | <ul><li>[X] Sim </li></ul> |
+| 4ª       | Adicionar logo do app na tela de Auth                                                         | 0 | Evandro Monte             | <ul><li>[X] Sim </li></ul> |
+| 4ª       | Implementar menu na tela de chat                                                              | 0 | João Pedro Chaves         | <ul><li>[X] Sim </li></ul> |
+| 4ª       | Mudar as cores de TODOS os icones para #007AFF                                                | 0 | Evandro Monte             | <ul><li>[X] Sim </li></ul> |
+| 4ª       | Cache mensagem                                                                                | 0 | Max Nícolas               | <ul><li>[X] Sim </li></ul> |
+| 4ª       | Header transparente tela de previewImage                                                      | 0 | João Pedro Chaves de Lima | <ul><li>[X] Sim </li></ul> |
 
 ## Sprint Review
 
