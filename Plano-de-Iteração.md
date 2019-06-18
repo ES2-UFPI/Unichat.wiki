@@ -1,30 +1,31 @@
 # Histórico de revisões deste documento
 
-| Data       | Versão | Descrição                                                        | Ator                         |
-| ---------- | ------ | ---------------------------------------------------------------- | ---------------------------- |
-| 9/04/2019  | 0.1    | Definição da primeira iteração                                   | José Chaves Neto             |
-| 24/04/2019 | 0.2    | Definição do Sprint Review e Sprint Retrospective da 1ª Iteração | Max Nícolas de Oliveira Lima |
-| 24/04/2019 | 0.3    | Definição da segunda iteração                                    | Max Nícolas de Oliveira Lima |
-| 03/05/2019 | 0.4    | Quebra de uma das atividades                                     | Max Nícolas de Oliveira Lima |
-| 07/05/2019 | 0.5    | Quebra de uma das atividades                                     | Max Nícolas de Oliveira Lima |
-| 09/05/2019 | 0.6    | Definição do Sprint Review e Sprint Retrospective da 2ª Iteração | João Pedro Chaves de Lima    |
-| 09/05/2019 | 0.7    | Definição da terceira iteração                                   | João Pedro Chaves de Lima    |
-| 11/05/2019 | 0.8    | Adição de uma atividade                                          | João Pedro Chaves de Lima    |
-| 14/05/2019 | 0.9    | Adição de uma atividade                                          | João Pedro Chaves de Lima    |
-| 21/05/2019 | 0.10   | Adição de atividades                                             | João Pedro Chaves de Lima    |
-| 27/05/2019 | 0.11   | Adição de atividades e correção de erros de digitação            | João Pedro Chaves de Lima    |
-| 28/05/2019 | 0.12   | Fechamento parcial da iteração III                               | João Pedro Chaves de Lima    |
-| 28/05/2019 | 0.13   | Correção de erro de digitação                                    | João Pedro Chaves de Lima    |
-| 28/05/2019 | 0.14   | Definição do Sprint Review e Sprint Retrospective da 3ª Iteração | Evandro Monte Barros Junior  |
-| 28/05/2019 | 0.15   | Mudança na Sprint Review                                         | Evandro Monte Barros Junior  |
-| 28/05/2019 | 0.16   | Adicionado casos de uso da 4º iteração                           | Evandro Monte Barros Junior  |
-| 28/05/2019 | 0.17   | Correção do histórico de revisões                                | Evandro Monte Barros Junior  |
-| 28/05/2019 | 0.18   | Definição da 4º iteração                                         | Evandro Monte Barros Junior  |
-| 28/05/2019 | 0.19   | Feito soma dos story points                                      | Evandro Monte Barros Junior  |
-| 28/05/2019 | 0.20   | Corrigido data final da iteração                                 | Evandro Monte Barros Junior  |
-| 04/06/2019 | 0.21   | Adicionada novas histórias                                 | Evandro Monte Barros Junior  |
-| 04/06/2019 | 0.22   | Corrigido erro de ortografia                                 | Evandro Monte Barros Junior  |
-| 04/06/2019 | 0.23   | Duas histórias retiradas pois devido as implementações anteriores elas se tornaram improdutivas                                 | Evandro Monte Barros Junior  |
+| Data       | Versão | Descrição                                                                                       | Ator                         |
+| ---------- | ------ | ----------------------------------------------------------------------------------------------- | ---------------------------- |
+| 9/04/2019  | 0.1    | Definição da primeira iteração                                                                  | José Chaves Neto             |
+| 24/04/2019 | 0.2    | Definição do Sprint Review e Sprint Retrospective da 1ª Iteração                                | Max Nícolas de Oliveira Lima |
+| 24/04/2019 | 0.3    | Definição da segunda iteração                                                                   | Max Nícolas de Oliveira Lima |
+| 03/05/2019 | 0.4    | Quebra de uma das atividades                                                                    | Max Nícolas de Oliveira Lima |
+| 07/05/2019 | 0.5    | Quebra de uma das atividades                                                                    | Max Nícolas de Oliveira Lima |
+| 09/05/2019 | 0.6    | Definição do Sprint Review e Sprint Retrospective da 2ª Iteração                                | João Pedro Chaves de Lima    |
+| 09/05/2019 | 0.7    | Definição da terceira iteração                                                                  | João Pedro Chaves de Lima    |
+| 11/05/2019 | 0.8    | Adição de uma atividade                                                                         | João Pedro Chaves de Lima    |
+| 14/05/2019 | 0.9    | Adição de uma atividade                                                                         | João Pedro Chaves de Lima    |
+| 21/05/2019 | 0.10   | Adição de atividades                                                                            | João Pedro Chaves de Lima    |
+| 27/05/2019 | 0.11   | Adição de atividades e correção de erros de digitação                                           | João Pedro Chaves de Lima    |
+| 28/05/2019 | 0.12   | Fechamento parcial da iteração III                                                              | João Pedro Chaves de Lima    |
+| 28/05/2019 | 0.13   | Correção de erro de digitação                                                                   | João Pedro Chaves de Lima    |
+| 28/05/2019 | 0.14   | Definição do Sprint Review e Sprint Retrospective da 3ª Iteração                                | Evandro Monte Barros Junior  |
+| 28/05/2019 | 0.15   | Mudança na Sprint Review                                                                        | Evandro Monte Barros Junior  |
+| 28/05/2019 | 0.16   | Adicionado casos de uso da 4º iteração                                                          | Evandro Monte Barros Junior  |
+| 28/05/2019 | 0.17   | Correção do histórico de revisões                                                               | Evandro Monte Barros Junior  |
+| 28/05/2019 | 0.18   | Definição da 4º iteração                                                                        | Evandro Monte Barros Junior  |
+| 28/05/2019 | 0.19   | Feito soma dos story points                                                                     | Evandro Monte Barros Junior  |
+| 28/05/2019 | 0.20   | Corrigido data final da iteração                                                                | Evandro Monte Barros Junior  |
+| 04/06/2019 | 0.21   | Adicionada novas histórias                                                                      | Evandro Monte Barros Junior  |
+| 04/06/2019 | 0.22   | Corrigido erro de ortografia                                                                    | Evandro Monte Barros Junior  |
+| 04/06/2019 | 0.23   | Duas histórias retiradas pois devido as implementações anteriores elas se tornaram improdutivas | Evandro Monte Barros Junior  |
+| 18/06/2019 | 0.24   | Fechamento parcial da iteração                                                             | João Pedro Chaves de Lima    |
 
 # 1ª Iteração
 
@@ -238,11 +239,11 @@ Todos os integrantes irão ter o papel de desenvolvedor e três desses integrant
 - Traduzir a mensagem de acordo com o idioma setado pelo usuário
 - Visto por último de um usuário
 - Push notification
-- Botão de deslogar (Apenas para teste)
+- Botão de Logout (Apenas para teste)
 - Número mensagens não lida em uma conversa
 - Barra de pesquisar conversas e contatos
 - Exibir perfil de usuário
-- Editar pefil na configuração
+- Editar perfil na configuração
 
 ### Implementado
 
@@ -286,33 +287,54 @@ Todos os integrantes irão ter o papel de desenvolvedor e três desses integrant
 
 ## Histórias planejadas
 
-| Iteração | Caso de Uso                                                                                   | Pontos       | Responsável       | Finalizada                 |
-| -------- | --------------------------------------------------------------------------------------------- | ------------ | ----------------- | -------------------------- |
-| 4ª       | Função para criar o grupo                                                                     | 3            | José Chaves Neto  | <ul><li>[ ] Sim </li></ul> |
-| 4ª       | Traduzir a mensagem dinamicamente entre os integrantes do grupo                               | 5            | José Chaves Neto  | <ul><li>[ ] Sim </li></ul> |
-| 4ª       | Função para sair do grupo                                                                     | 1            | José Chaves Neto  | <ul><li>[ ] Sim </li></ul> |
-| 4ª       | Função para adicionar pariticipantes no grupo                                                 | 2            | José Chaves Neto  | <ul><li>[ ] Sim </li></ul> |
-| 4ª       | Função para remover participantes do grupo                                                    | 1            | José Chaves Neto  | <ul><li>[ ] Sim </li></ul> |
-| 4ª       | Função para alterar dados de um grupo                                                         | 2            | José Chaves Neto  | <ul><li>[ ] Sim </li></ul> |
-| 4ª       | Estruturação do grupo no firebase                                                             | 5            | José Chaves Neto  | <ul><li>[ ] Sim </li></ul> |
-| 4ª       | Botão de Excluir Conta                                                                        | 1            | Evandro Junior    | <ul><li>[ ] Sim </li></ul> |
-| 4ª       | Notificação enable/disable                                                                    | 2            | José Chaves Neto  | <ul><li>[ ] Sim </li></ul> |
-| 4ª       | Tela de enviar Feedback + Enviar Feedback                                                     | 3            | Max Nícolas       | <ul><li>[ ] Sim </li></ul> |
-| 4ª       | Tela de políticas de privacidade                                                              | 1            | João Pedro Chaves | <ul><li>[ ] Sim </li></ul> |
-| 4ª       | Compartilhar conteúdo no Unichat                                                              | 1            | João Pedro Chaves | <ul><li>[ ] Sim </li></ul> |
-| 4ª       | Tela de informações sobre o aplicativo                                                        | 1            | João Pedro Chaves | <ul><li>[ ] Sim </li></ul> |
-| 4ª       | Componente mensagem personalizado para mostrar o nome da pessoa que envia a mensagem no grupo | 2            | Max Nícolas       | <ul><li>[ ] Sim </li></ul> |
-| 4ª       | Push Notification - Passagem da tela de conversas para chat                                   | não definido | não definido      | <ul><li>[ ] Sim </li></ul> |
-| 4ª       | Push Notification - Corrigir Warning gerada                                                   | não definido | não definido      | <ul><li>[ ] Sim </li></ul> |
-| 4ª       | Idioma Original - Retornar ao idioma principal                                                | não definido | não definido      | <ul><li>[ ] Sim </li></ul> |
-| 4ª       | Idioma Original - Persistência do idioma que se encontrava na tela de chat                    | não definido | não definido      | <ul><li>[ ] Sim </li></ul> |
-| 4ª       | Contatos - Ao editar foto atualizar na tela de contatos e perfil                              | não definido | não definido      | <ul><li>[ ] Sim </li></ul> |
-| 4ª       | Implementação de Cache - Nome de usuário, foto de perfil, email e mensagens recentes          | não definido | não definido      | <ul><li>[ ] Sim </li></ul> |
-| 4ª       | Listas - Contatos e Conversas alterar para pure component                                     | não definido | não definido      | <ul><li>[ ] Sim </li></ul> |
-| 4ª       | Imagens - limitar tamanho                                                                     | não definido | não definido      | <ul><li>[ ] Sim </li></ul> |
-| 4ª       | Área dos cliques - Permitir margem de distância do ícone clicado                               | não definido | não definido      | <ul><li>[ ] Sim </li></ul> |
-| 4ª       | Orientação de tela - Manter em modo retrato                                                   | não definido | não definido      | <ul><li>[ ] Sim </li></ul> |
-| 4ª       | Touchables - Testar a biblioteca react-native-platform-touchable                              | não definido | não definido      | <ul><li>[ ] Sim </li></ul> |
-| 4ª       | Fontes Responsíveis - Manter padronização em todos os dispositivos                            | não definido | não definido      | <ul><li>[ ] Sim </li></ul> |
-| 4ª       |Substituir o Header do Navigation no Preview Image                            | não definido | não definido      | <ul><li>[ ] Sim </li></ul> |
-| 4ª       |Criação do ícone e Splash Screen             | não definido | não definido      | <ul><li>[ ] Sim </li></ul> |
+| Iteração | Caso de Uso                                                                                   | Pontos       | Responsável               | Finalizada                 |
+| -------- | --------------------------------------------------------------------------------------------- | ------------ | ------------------------- | -------------------------- |
+| 4ª       | Função para criar o grupo                                                                     | 3            | José Chaves Neto          | <ul><li>[X] Sim </li></ul> |
+| 4ª       | Traduzir a mensagem dinamicamente entre os integrantes do grupo                               | 5            | José Chaves Neto          | <ul><li>[X] Sim </li></ul> |
+| 4ª       | Função para sair do grupo                                                                     | 1            | José Chaves Neto          | <ul><li>[ ] Sim </li></ul> |
+| 4ª       | Função para adicionar participantes no grupo                                                  | 2            | José Chaves Neto          | <ul><li>[X] Sim </li></ul> |
+| 4ª       | Função para remover participantes do grupo                                                    | 1            | José Chaves Neto          | <ul><li>[ ] Sim </li></ul> |
+| 4ª       | Função para alterar dados de um grupo                                                         | 2            | José Chaves Neto          | <ul><li>[ ] Sim </li></ul> |
+| 4ª       | Estruturação do grupo no firebase                                                             | 5            | José Chaves Neto          | <ul><li>[X] Sim </li></ul> |
+| 4ª       | Botão de Excluir Conta                                                                        | 1            | Evandro Junior            | <ul><li>[X] Sim </li></ul> |
+| 4ª       | Notificação enable/disable                                                                    | 2            | José Chaves Neto          | <ul><li>[X] Sim </li></ul> |
+| 4ª       | Tela de enviar Feedback + Enviar Feedback                                                     | 3            | Max Nícolas               | <ul><li>[X] Sim </li></ul> |
+| 4ª       | Tela de políticas de privacidade                                                              | 1            | João Pedro Chaves         | <ul><li>[X] Sim </li></ul> |
+| 4ª       | Compartilhar conteúdo no Unichat                                                              | 1            | João Pedro Chaves         | <ul><li>[X] Sim </li></ul> |
+| 4ª       | Tela de informações sobre o aplicativo                                                        | 1            | João Pedro Chaves         | <ul><li>[X] Sim </li></ul> |
+| 4ª       | Componente mensagem personalizado para mostrar o nome da pessoa que envia a mensagem no grupo | 2            | Max Nícolas               | <ul><li>[X] Sim </li></ul> |
+| 4ª       | Push Notification - Passagem da tela de conversas para chat                                   | não definido | José Chaves Neto          | <ul><li>[X] Sim </li></ul> |
+| 4ª       | Push Notification - Corrigir Warning gerada                                                   | não definido | José Chaves Neto          | <ul><li>[X] Sim </li></ul> |
+| 4ª       | Idioma Original - Retornar ao idioma principal                                                | não definido | Max Nícolas               | <ul><li>[X] Sim </li></ul> |
+| 4ª       | Idioma Original - Persistência do idioma que se encontrava na tela de chat                    | não definido | Max Nícolas               | <ul><li>[X] Sim </li></ul> |
+| 4ª       | Contatos - Ao editar foto atualizar na tela de contatos e perfil                              | não definido | não definido              | <ul><li>[ ] Sim </li></ul> |
+| 4ª       | Implementação de Cache - Nome de usuário, foto de perfil, email e mensagens recentes          | não definido | não definido              | <ul><li>[ ] Sim </li></ul> |
+| 4ª       | Listas - Contatos e Conversas alterar para pure component                                     | não definido | Max Nícolas               | <ul><li>[X] Sim </li></ul> |
+| 4ª       | Imagens - limitar tamanho                                                                     | não definido | Max Nícolas               | <ul><li>[X] Sim </li></ul> |
+| 4ª       | Área dos cliques - Permitir margem de distância do ícone clicado                              | não definido | Max Nícolas               | <ul><li>[X] Sim </li></ul> |
+| 4ª       | Orientação de tela - Manter em modo retrato                                                   | não definido | José Chaves Neto          | <ul><li>[X] Sim </li></ul> |
+| 4ª       | Touchables - Testar a biblioteca react-native-platform-touchable                              | não definido | Max Nícolas               | <ul><li>[X] Sim </li></ul> |
+| 4ª       | Fontes Responsíveis - Manter padronização em todos os dispositivos                            | não definido | João Pedro Chaves         | <ul><li>[X] Sim </li></ul> |
+| 4ª       | Substituir o Header do Navigation no Preview Image                                            | não definido | não definido              | <ul><li>[X] Sim </li></ul> |
+| 4ª       | Criação do ícone e Splash Screen                                                              | não definido | José Chaves               | <ul><li>[X] Sim </li></ul> |
+| 4ª       | Refatorar tela de verificação                                                                 | não definido | Max Nícolas               | <ul><li>[X] Sim </li></ul> |
+| 4ª       | Adicionar logo do app na tela de Auth                                                         | não definido | Evandro Monte             | <ul><li>[X] Sim </li></ul> |
+| 4ª       | Implementar menu na tela de chat                                                              | não definido | João Pedro Chaves         | <ul><li>[X] Sim </li></ul> |
+| 4ª       | Mudar as cores de TODOS os icones para #007AFF                                                | não definido | Evandro Monte             | <ul><li>[X] Sim </li></ul> |
+| 4ª       | Cache mensagem                                                                                | não definido | Max Nícolas               | <ul><li>[X] Sim </li></ul> |
+| 4ª       | Header transparente tela de previewImage                                                      | não definido | João Pedro Chaves de Lima | <ul><li>[X] Sim </li></ul> |
+
+## Sprint Review
+
+### Planejado
+- 
+
+### Implementado
+- 
+
+### Sprint Retrospective
+### Problemas
+- 
+
+### Ações
+- 
