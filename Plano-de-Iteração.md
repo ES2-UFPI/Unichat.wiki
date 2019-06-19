@@ -26,6 +26,7 @@
 | 04/06/2019 | 0.22   | Corrigido erro de ortografia                                                                    | Evandro Monte Barros Junior  |
 | 04/06/2019 | 0.23   | Duas histórias retiradas pois devido as implementações anteriores elas se tornaram improdutivas | Evandro Monte Barros Junior  |
 | 18/06/2019 | 0.24   | Fechamento parcial da iteração                                                             | João Pedro Chaves de Lima    |
+| 19/06/2019 | 0.25   | Adicionada informação sobre teste e correção de erros de português                                                             | João Pedro Chaves de Lima    |
 
 # 1ª Iteração
 
@@ -341,12 +342,12 @@ Todos os integrantes irão ter o papel de desenvolvedor e três desses integrant
 | Autenticação        |      sim     |   2º   |
 | Feedback            |      sim     |   4º   |
 
-Como pode ser visto na tabela todos os casos de usos planejados no inicio do projeto foram implementados, esses casos de uso foram divididos em diversas tarefas, que foram implementadas em 4 sprints, para mais detalhes sobre as tarefas verifique o plano de cada sprint acima. 
+Como pode ser visto na tabela todos os casos de usos planejados no inicio do projeto foram implementados, esses casos de uso foram divididos em diversas tarefas, que foram implementadas em 4 Sprints, para mais detalhes sobre as tarefas verifique o plano de cada sprint acima. 
 
 ### Final Retrospective
-Nesse último sprint o grupo estava já bastante confortavel com o processo adotado e com a tecnologia, o desenvolvimento ocorreu sem grandes problemas, acredito que o unico imprevisto foi o tempo por causa do fim de periodo. O projeto como todo foi um desafio para todos do grupo mas que com certeza contribiu bastante, tanto em conhecimento técnico como em experiência. 
+Nesse último sprint o grupo estava já bastante confortável com o processo adotado e com a tecnologia, o desenvolvimento ocorreu sem grandes problemas, acredito que o único imprevisto foi o tempo por causa do fim de período. O projeto como todo foi um desafio para todos do grupo mas que com certeza contribuiu bastante, tanto em conhecimento técnico como em experiência. 
 
-Nesse projeto apredemos a trabalhar em equipe e a trabalhar com um processo bastante utilizado no mercado.
+Nesse projeto aprendemos a trabalhar em equipe e a trabalhar com um processo bastante utilizado no mercado.
 Construimos uma aplicação real que talvez no futuro esteja pelas lojas de apps :).
 
 Acredito que a disciplina está no caminho certo, talvez seja a disciplina que mais contribui para um aluno de cc hoje.
@@ -355,3 +356,9 @@ Alguns pequenos detalhes devem ser revisto talvez, como a implementação de tes
 #### [102](https://github.com/ES2-UFPI/Unichat/issues?q=is%3Aissue+sort%3Aupdated-desc+is%3Aclosed) Issue fechadas
 #### [104](https://github.com/ES2-UFPI/Unichat/pulls?q=is%3Apr+sort%3Aupdated-desc+is%3Aclosed) Merged PRs
 #### [536](https://github.com/ES2-UFPI/Unichat/commits/master) commits
+
+### Testes
+
+#### [#211](https://github.com/ES2-UFPI/Unichat/pull/211) Teste da tela de Sobre
+#### [#201](https://github.com/ES2-UFPI/Unichat/pull/201) Teste da tela de Feedback
+#### [#202](https://github.com/ES2-UFPI/Unichat/pull/202) Teste da tela de Grupos
