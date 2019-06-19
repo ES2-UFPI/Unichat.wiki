@@ -324,17 +324,34 @@ Todos os integrantes irão ter o papel de desenvolvedor e três desses integrant
 | 4ª       | Cache mensagem                                                                                | 0 | Max Nícolas               | <ul><li>[X] Sim </li></ul> |
 | 4ª       | Header transparente tela de previewImage                                                      | 0 | João Pedro Chaves de Lima | <ul><li>[X] Sim </li></ul> |
 
-## Sprint Review
+## Final Review
 
-### Planejado
-- 
+### Planejamento
 
-### Implementado
-- 
+| Planejado           | Implementado | Sprint |
+|---------------------|--------------|--------|
+| Traduzir mensagem   |      sim     |   1º   |
+| Gerenciar idiomas   |      sim     |   3º   |
+| Visualizar contatos |      sim     |   2º   |
+| Gerenciar conversas |      sim     |   2º   |
+| Notificações        |      sim     |   3º   |
+| Enviar mensagem     |      sim     |   1º   |
+| Gerenciar grupos    |      sim     |   4ª   |
+| Ver língua original |      sim     |   2º   |
+| Autenticação        |      sim     |   2º   |
+| Feedback            |      sim     |   4º   |
 
-### Sprint Retrospective
-### Problemas
-- 
+Como pode ser visto na tabela todos os casos de usos planejados no inicio do projeto foram implementados, esses casos de uso foram divididos em diversas tarefas, que foram implementadas em 4 sprints, para mais detalhes sobre as tarefas verifique o plano de cada sprint acima. 
 
-### Ações
-- 
+### Final Retrospective
+Nesse último sprint o grupo estava já bastante confortavel com o processo adotado e com a tecnologia, o desenvolvimento ocorreu sem grandes problemas, acredito que o unico imprevisto foi o tempo por causa do fim de periodo. O projeto como todo foi um desafio para todos do grupo mas que com certeza contribiu bastante, tanto em conhecimento técnico como em experiência. 
+
+Nesse projeto apredemos a trabalhar em equipe e a trabalhar com um processo bastante utilizado no mercado.
+Construimos uma aplicação real que talvez no futuro esteja pelas lojas de apps :).
+
+Acredito que a disciplina está no caminho certo, talvez seja a disciplina que mais contribui para um aluno de cc hoje.
+Alguns pequenos detalhes devem ser revisto talvez, como a implementação de testes na ultima iteração e o planejamento inicial do projeto.
+### Stats
+#### [102](https://github.com/ES2-UFPI/Unichat/issues?q=is%3Aissue+sort%3Aupdated-desc+is%3Aclosed) Issue fechadas
+#### [104](https://github.com/ES2-UFPI/Unichat/pulls?q=is%3Apr+sort%3Aupdated-desc+is%3Aclosed) Merged PRs
+#### [536](https://github.com/ES2-UFPI/Unichat/commits/master) commits
